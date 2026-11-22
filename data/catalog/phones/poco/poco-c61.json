@@ -82,6 +82,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:mi.com/global/product/poco-c61/specs/",
         "ai_knowledge"
       ]
     },
@@ -102,6 +103,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:mi.com/global/product/poco-c61/specs/",
         "ai_knowledge"
       ]
     }

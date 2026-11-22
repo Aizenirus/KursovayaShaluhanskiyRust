@@ -58,7 +58,7 @@
       "sensor": null,
       "mp": 50,
       "aperture": 1.6,
-      "focal_mm": 23,
+      "focal_mm": null,
       "fov_deg": null,
       "optical_zoom_x": null,
       "ois": true,
@@ -69,28 +69,10 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:honor.com/global/phones/honor-magic8-pro/spec/",
         "ai_knowledge"
-      ]
-    },
-    {
-      "role": "ultrawide",
-      "position": 0,
-      "sensor": null,
-      "mp": 50,
-      "aperture": 2,
-      "focal_mm": null,
-      "fov_deg": null,
-      "optical_zoom_x": null,
-      "ois": false,
-      "af": "pdaf",
-      "min_focus_cm": null,
-      "video_max": null,
-      "processing_score": 72,
-      "processing_basis": "reviews_rubric",
-      "_q": "estimated",
-      "_src": [
-        "ai_knowledge"
-      ]
+      ],
+      "sensor_size_inch": "1/1.3"
     },
     {
       "role": "periscope",
@@ -109,6 +91,29 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:honor.com/global/phones/honor-magic8-pro/spec/",
+        "ai_knowledge"
+      ],
+      "sensor_size_inch": "1/1.4"
+    },
+    {
+      "role": "ultrawide",
+      "position": 0,
+      "sensor": null,
+      "mp": 50,
+      "aperture": 2,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": 72,
+      "processing_basis": "reviews_rubric",
+      "_q": "estimated",
+      "_src": [
+        "manufacturer:honor.com/global/phones/honor-magic8-pro/spec/",
         "ai_knowledge"
       ]
     },
@@ -129,6 +134,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:honor.com/global/phones/honor-magic8-pro/spec/",
         "ai_knowledge"
       ]
     }

@@ -69,8 +69,10 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:en-in.support.motorola.com/app/answers/detail/a_id/178982",
         "ai_knowledge"
-      ]
+      ],
+      "sensor_size_inch": "1/1.55"
     },
     {
       "role": "ultrawide",
@@ -89,6 +91,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:en-in.support.motorola.com/app/answers/detail/a_id/178982",
         "ai_knowledge"
       ]
     },
@@ -109,6 +112,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:en-in.support.motorola.com/app/answers/detail/a_id/178982",
         "ai_knowledge"
       ]
     },
@@ -122,13 +126,14 @@
       "fov_deg": null,
       "optical_zoom_x": null,
       "ois": false,
-      "af": "fixed",
+      "af": "pdaf",
       "min_focus_cm": null,
       "video_max": null,
       "processing_score": 54,
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:en-in.support.motorola.com/app/answers/detail/a_id/178982",
         "ai_knowledge"
       ]
     }

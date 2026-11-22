@@ -58,7 +58,7 @@
       "sensor": null,
       "mp": 50,
       "aperture": 1.4,
-      "focal_mm": 23,
+      "focal_mm": null,
       "fov_deg": null,
       "optical_zoom_x": null,
       "ois": true,
@@ -69,6 +69,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:honor.com/global/phones/honor-magic7-pro/spec/",
         "ai_knowledge"
       ]
     },
@@ -89,13 +90,14 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:honor.com/global/phones/honor-magic7-pro/spec/",
         "ai_knowledge"
       ]
     },
     {
       "role": "periscope",
       "position": 0,
-      "sensor": "samsung-isocell-hp3",
+      "sensor": null,
       "mp": 200,
       "aperture": 2.6,
       "focal_mm": null,
@@ -109,6 +111,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:honor.com/global/phones/honor-magic7-pro/spec/",
         "ai_knowledge"
       ]
     },
@@ -129,6 +132,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:honor.com/global/phones/honor-magic7-pro/spec/",
         "ai_knowledge"
       ]
     }

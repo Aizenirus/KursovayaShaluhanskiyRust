@@ -54,11 +54,31 @@
   ],
   "cameras": [
     {
+      "role": "ultrawide",
+      "position": 0,
+      "sensor": null,
+      "mp": 50,
+      "aperture": 2.2,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:honor.com/global/phones/honor-magic-v6/spec/"
+      ]
+    },
+    {
       "role": "main",
       "position": 0,
       "sensor": null,
       "mp": 50,
-      "aperture": null,
+      "aperture": 1.6,
       "focal_mm": null,
       "fov_deg": null,
       "optical_zoom_x": null,
@@ -68,10 +88,9 @@
       "video_max": null,
       "processing_score": null,
       "processing_basis": null,
-      "_q": "estimated",
+      "_q": "verified",
       "_src": [
-        "gsmarena:honor_magic_v6-review-2968",
-        "beebom:gadgets.beebom.com/news/honor-magic-v6-announced-with-snapdragon-8-elite-gen-5-and-6600mah-battery"
+        "manufacturer:honor.com/global/phones/honor-magic-v6/spec/"
       ]
     },
     {
@@ -79,7 +98,7 @@
       "position": 0,
       "sensor": null,
       "mp": 64,
-      "aperture": null,
+      "aperture": 2.5,
       "focal_mm": null,
       "fov_deg": null,
       "optical_zoom_x": 3.0,
@@ -89,52 +108,9 @@
       "video_max": null,
       "processing_score": null,
       "processing_basis": null,
-      "_q": "estimated",
+      "_q": "verified",
       "_src": [
-        "gsmarena:honor_magic_v6-review-2968",
-        "beebom:gadgets.beebom.com/news/honor-magic-v6-announced-with-snapdragon-8-elite-gen-5-and-6600mah-battery"
-      ]
-    },
-    {
-      "role": "ultrawide",
-      "position": 0,
-      "sensor": null,
-      "mp": 50,
-      "aperture": null,
-      "focal_mm": null,
-      "fov_deg": null,
-      "optical_zoom_x": null,
-      "ois": false,
-      "af": "pdaf",
-      "min_focus_cm": null,
-      "video_max": null,
-      "processing_score": null,
-      "processing_basis": null,
-      "_q": "estimated",
-      "_src": [
-        "gsmarena:honor_magic_v6-review-2968",
-        "beebom:gadgets.beebom.com/news/honor-magic-v6-announced-with-snapdragon-8-elite-gen-5-and-6600mah-battery"
-      ]
-    },
-    {
-      "role": "cover",
-      "position": 0,
-      "sensor": null,
-      "mp": 20,
-      "aperture": null,
-      "focal_mm": null,
-      "fov_deg": null,
-      "optical_zoom_x": null,
-      "ois": false,
-      "af": "fixed",
-      "min_focus_cm": null,
-      "video_max": null,
-      "processing_score": null,
-      "processing_basis": null,
-      "_q": "estimated",
-      "_src": [
-        "gsmarena:honor_magic_v6-review-2968",
-        "beebom:gadgets.beebom.com/news/honor-magic-v6-announced-with-snapdragon-8-elite-gen-5-and-6600mah-battery"
+        "manufacturer:honor.com/global/phones/honor-magic-v6/spec/"
       ]
     },
     {
@@ -142,7 +118,7 @@
       "position": 0,
       "sensor": null,
       "mp": 20,
-      "aperture": null,
+      "aperture": 2.2,
       "focal_mm": null,
       "fov_deg": null,
       "optical_zoom_x": null,
@@ -152,10 +128,29 @@
       "video_max": null,
       "processing_score": null,
       "processing_basis": null,
-      "_q": "estimated",
+      "_q": "verified",
       "_src": [
-        "gsmarena:honor_magic_v6-review-2968",
-        "beebom:gadgets.beebom.com/news/honor-magic-v6-announced-with-snapdragon-8-elite-gen-5-and-6600mah-battery"
+        "manufacturer:honor.com/global/phones/honor-magic-v6/spec/"
+      ]
+    },
+    {
+      "role": "cover",
+      "position": 0,
+      "sensor": null,
+      "mp": 20,
+      "aperture": 2.2,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "fixed",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:honor.com/global/phones/honor-magic-v6/spec/"
       ]
     }
   ],

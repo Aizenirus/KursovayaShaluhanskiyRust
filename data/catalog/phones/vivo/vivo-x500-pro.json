@@ -56,8 +56,8 @@
       "role": "main",
       "position": 0,
       "sensor": null,
-      "mp": 64,
-      "aperture": null,
+      "mp": 50,
+      "aperture": 1.57,
       "focal_mm": null,
       "fov_deg": null,
       "optical_zoom_x": null,
@@ -67,9 +67,69 @@
       "video_max": null,
       "processing_score": null,
       "processing_basis": null,
-      "_q": "estimated",
+      "_q": "verified",
       "_src": [
-        "project_seed"
+        "manufacturer:vivo.com/en/products/param/x500-pro"
+      ]
+    },
+    {
+      "role": "ultrawide",
+      "position": 0,
+      "sensor": null,
+      "mp": 50,
+      "aperture": 2,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:vivo.com/en/products/param/x500-pro"
+      ]
+    },
+    {
+      "role": "periscope",
+      "position": 0,
+      "sensor": null,
+      "mp": 200,
+      "aperture": 2.67,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:vivo.com/en/products/param/x500-pro"
+      ]
+    },
+    {
+      "role": "front",
+      "position": 0,
+      "sensor": null,
+      "mp": 50,
+      "aperture": 2,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "fixed",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:vivo.com/en/products/param/x500-pro"
       ]
     }
   ],

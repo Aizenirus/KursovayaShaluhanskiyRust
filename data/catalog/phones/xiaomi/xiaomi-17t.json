@@ -56,10 +56,50 @@
     {
       "role": "main",
       "position": 0,
+      "sensor": "xiaomi-light-fusion-800",
+      "mp": 50,
+      "aperture": 1.7,
+      "focal_mm": 23,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": true,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:mi.com/global/product/xiaomi-17t/specs/"
+      ]
+    },
+    {
+      "role": "periscope",
+      "position": 0,
       "sensor": null,
       "mp": 50,
-      "aperture": null,
-      "focal_mm": null,
+      "aperture": 3,
+      "focal_mm": 115,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": true,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:mi.com/global/product/xiaomi-17t/specs/"
+      ]
+    },
+    {
+      "role": "ultrawide",
+      "position": 0,
+      "sensor": null,
+      "mp": 12,
+      "aperture": 2.2,
+      "focal_mm": 15,
       "fov_deg": null,
       "optical_zoom_x": null,
       "ois": false,
@@ -68,9 +108,29 @@
       "video_max": null,
       "processing_score": null,
       "processing_basis": null,
-      "_q": "estimated",
+      "_q": "verified",
       "_src": [
-        "project_seed"
+        "manufacturer:mi.com/global/product/xiaomi-17t/specs/"
+      ]
+    },
+    {
+      "role": "front",
+      "position": 0,
+      "sensor": null,
+      "mp": 32,
+      "aperture": 2.2,
+      "focal_mm": 21,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "fixed",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:mi.com/global/product/xiaomi-17t/specs/"
       ]
     }
   ],

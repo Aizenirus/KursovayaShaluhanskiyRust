@@ -14,6 +14,7 @@ import csv
 import hashlib
 import json
 import math
+import re
 import shutil
 import sqlite3
 import sys
@@ -76,6 +77,14 @@ def sensor_geometry(s: dict) -> tuple[float, float]:
     size = s["size_inch"]
     diag = s.get("diag_mm") or (16.0 / float(size.split("/")[1]) if "/" in size else 16.0)
     return diag, 0.48 * diag * diag
+
+
+SIZE_RE = re.compile(r"^(1|1/\d+(\.\d+)?)$")
+
+
+def size_area(size: str | None) -> float | None:
+    """Площадь по оптическому формату модуля («1/1.56»), когда сенсор не назван (поле sensor_size_inch)."""
+    return sensor_geometry({"size_inch": size})[1] if size and SIZE_RE.match(size) else None
 
 
 def sensor_hw(area: float, tech: list[str]) -> int:
@@ -275,6 +284,8 @@ def check_honesty(rep: Report, path: Path, d: dict, sensor_mp: dict, brand_name:
         smp = sensor_mp.get(c.get("sensor"))
         if smp and c.get("mp") and abs(smp - c["mp"]) > 0.15 * max(smp, c["mp"]):
             rep.err(w, f"камера {c['role']} {c['mp']} МП, а сенсор {c['sensor']} — {smp} МП", "H7")
+        if c.get("sensor_size_inch") and not SIZE_RE.match(c["sensor_size_inch"]):
+            rep.err(w, f"камера {c['role']}: формат сенсора «{c['sensor_size_inch']}» — нужно «1/1.56» или «1»")
     unchecked = 0
     for qk in d["quirks"]:
         note, q, ev = qk.get("note_ru") or "", qk.get("_q"), qk.get("evidence") or []
@@ -475,7 +486,8 @@ def build(files, refs_raw, rep: Report) -> dict:
         dx = d["camera_features"].get("dxomark") or {}
         totals: dict[str, list[int]] = {}
         for c in cams:
-            area = sensor_area.get(c.get("sensor"))
+            # сенсор из справочника, иначе — оптический формат модуля из источника (sensor_size_inch)
+            area = sensor_area.get(c.get("sensor")) or size_area(c.get("sensor_size_inch"))
             hw = module_hw(c["role"], area, c.get("aperture"), c.get("ois"), c.get("af"))
             zoom = c.get("optical_zoom_x")
             if c.get("focal_mm") and main.get("focal_mm") and c["role"] not in ("depth", "front", "front_ultrawide",
@@ -495,11 +507,12 @@ def build(files, refs_raw, rep: Report) -> dict:
             conn.execute(
                 "INSERT INTO phone_cameras (phone_id, role, position, sensor_id, mp, aperture, focal_mm, fov_deg, "
                 "optical_zoom_x, ois, af, min_focus_cm, video_max, module_hw_score, processing_score, "
-                "processing_basis, total_score, q, src) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                "processing_basis, total_score, q, src, sensor_size_inch) "
+                "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
                 (pid, c["role"], c.get("position", 0), sensor_id.get(c.get("sensor")), c["mp"], c.get("aperture"),
                  c.get("focal_mm"), c.get("fov_deg"), zoom, None if c.get("ois") is None else int(c["ois"]),
                  c.get("af"), c.get("min_focus_cm"), c.get("video_max"), hw, proc, basis, total, c["_q"],
-                 J(c.get("_src"))))
+                 J(c.get("_src")), c.get("sensor_size_inch")))
             if total is not None:
                 totals.setdefault(c["role"], []).append(total)
             c["_zoom"] = zoom

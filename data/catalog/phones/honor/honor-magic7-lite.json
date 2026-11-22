@@ -69,6 +69,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:honor.com/uk/phones/honor-magic7-lite/spec/",
         "ai_knowledge"
       ]
     },
@@ -89,6 +90,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:honor.com/uk/phones/honor-magic7-lite/spec/",
         "ai_knowledge"
       ]
     },
@@ -109,6 +111,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:honor.com/uk/phones/honor-magic7-lite/spec/",
         "ai_knowledge"
       ]
     }

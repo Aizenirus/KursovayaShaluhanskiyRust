@@ -82,7 +82,7 @@
     {
       "role": "main",
       "position": 0,
-      "sensor": null,
+      "sensor": "xiaomi-light-fusion-950",
       "mp": 50,
       "aperture": 1.67,
       "focal_mm": 23,
@@ -96,16 +96,38 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:mi.com/global/product/xiaomi-17/specs/",
+        "ai_knowledge"
+      ]
+    },
+    {
+      "role": "tele",
+      "position": 0,
+      "sensor": "samsung-isocell-jn5",
+      "mp": 50,
+      "aperture": 2,
+      "focal_mm": 60,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": true,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": 78,
+      "processing_basis": "reviews_rubric",
+      "_q": "estimated",
+      "_src": [
+        "manufacturer:mi.com/global/product/xiaomi-17/specs/",
         "ai_knowledge"
       ]
     },
     {
       "role": "ultrawide",
       "position": 0,
-      "sensor": null,
+      "sensor": "omnivision-ov50m",
       "mp": 50,
-      "aperture": 2.2,
-      "focal_mm": 14,
+      "aperture": 2.4,
+      "focal_mm": 17,
       "fov_deg": null,
       "optical_zoom_x": null,
       "ois": false,
@@ -116,40 +138,21 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
-        "ai_knowledge"
-      ]
-    },
-    {
-      "role": "periscope",
-      "position": 0,
-      "sensor": null,
-      "mp": 50,
-      "aperture": 2,
-      "focal_mm": 60,
-      "fov_deg": null,
-      "optical_zoom_x": 2.6,
-      "ois": true,
-      "af": "pdaf",
-      "min_focus_cm": null,
-      "video_max": null,
-      "processing_score": 78,
-      "processing_basis": "reviews_rubric",
-      "_q": "estimated",
-      "_src": [
+        "manufacturer:mi.com/global/product/xiaomi-17/specs/",
         "ai_knowledge"
       ]
     },
     {
       "role": "front",
       "position": 0,
-      "sensor": null,
+      "sensor": "omnivision-ov50m",
       "mp": 50,
       "aperture": 2.2,
-      "focal_mm": 21.0,
+      "focal_mm": 21,
       "fov_deg": null,
       "optical_zoom_x": null,
       "ois": false,
-      "af": "fixed",
+      "af": "pdaf",
       "min_focus_cm": null,
       "video_max": null,
       "processing_score": 68,
@@ -157,6 +160,7 @@
       "_q": "verified",
       "_src": [
         "wikipedia:Xiaomi_17",
+        "manufacturer:mi.com/global/product/xiaomi-17/specs/",
         "ai_knowledge"
       ]
     }

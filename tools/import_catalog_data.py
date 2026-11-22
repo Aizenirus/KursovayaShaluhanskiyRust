@@ -221,6 +221,8 @@ def parse_cameras(field: str, sensor_keys: dict):
                 if k not in sensor_keys:
                     raise Bad(f"камера: нет сенсора «{k}» в sensors.txt")
                 c["sensor"] = sensor_keys[k]["slug"]
+            elif re.fullmatch(r"in[\d.]+", o):  # формат сенсора из источника, если сам сенсор не назван:
+                c["sensor_size_inch"] = "1" if o == "in1" else "1/" + o[2:]  # in1.56 → 1/1.56″, in1 → 1″
             elif re.fullmatch(r"x[\d.]+", o):
                 c["optical_zoom_x"] = float(o[1:])
             elif re.fullmatch(r"v(720p|1080p|4K|8K)\d*", o):
@@ -375,8 +377,8 @@ def parse_line(brand: str, line: str, sensor_keys: dict, chip_keys: dict, seed: 
     # прочее
     quirks, special, aliases, notes = [], [], [], {}
     extra = f[10]
-    web = []
-    for part in re.findall(r"(q|s|a|n|w):((?:[^ ]| (?![qsanw]:))+)", extra):
+    web, cam_web = [], []
+    for part in re.findall(r"(q|s|a|n|w|c):((?:[^ ]| (?![qsanwc]:))+)", extra):
         k, v = part
         if k == "q":
             for item in v.split(","):
@@ -391,6 +393,8 @@ def parse_line(brand: str, line: str, sensor_keys: dict, chip_keys: dict, seed: 
             notes[code.strip()] = text.strip()
         elif k == "w":
             web += [x.strip() for x in v.split(",") if x.strip()]
+        elif k == "c":  # источник характеристик модулей камер (страница прочитана), отдельно от остальных полей
+            cam_web += [x.strip() for x in v.split(",") if x.strip()]
     if "seed" in opts:  # модель вышла после даты знаний нейросети: только поля старой базы и найденное в сети
         specs["_src"] = ["project_seed"] + web
         for c in cams:
@@ -406,6 +410,13 @@ def parse_line(brand: str, line: str, sensor_keys: dict, chip_keys: dict, seed: 
                 c["processing_basis"] = None
     elif web:
         specs["_src"] = [AI] + web
+    if cam_web:
+        # характеристики модулей (МП, диафрагма, фокусное, сенсор/формат, OIS) — со страницы c:; оценка обработки,
+        # если есть, — рубрика нейросети: такой модуль остаётся estimated и сохраняет пометку ai_knowledge
+        for c in cams:
+            ai = c["processing_score"] is not None and AI in (c["_src"] or [])
+            c["_src"] = list(cam_web) + ([AI] if ai else [])
+            c["_q"] = "estimated" if ai else "verified"
     if form in ("book_fold", "flip", "trifold", "rugged") and form not in special:
         special.insert(0, form)
     if form == "bar" and screen <= 6.1 and "compact" not in special:

@@ -69,6 +69,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:honor.com/global/phones/honor-x6c/spec/",
         "ai_knowledge"
       ]
     },
@@ -89,6 +90,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:honor.com/global/phones/honor-x6c/spec/",
         "ai_knowledge"
       ]
     }

@@ -55,9 +55,9 @@
     {
       "role": "main",
       "position": 0,
-      "sensor": null,
+      "sensor": "xiaomi-light-fusion-400",
       "mp": 50,
-      "aperture": null,
+      "aperture": 1.8,
       "focal_mm": null,
       "fov_deg": null,
       "optical_zoom_x": null,
@@ -67,9 +67,49 @@
       "video_max": null,
       "processing_score": null,
       "processing_basis": null,
-      "_q": "estimated",
+      "_q": "verified",
       "_src": [
-        "project_seed"
+        "manufacturer:mi.com/global/product/poco-m8-5g/specs/"
+      ]
+    },
+    {
+      "role": "depth",
+      "position": 0,
+      "sensor": null,
+      "mp": 2,
+      "aperture": 2.4,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "fixed",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:mi.com/global/product/poco-m8-5g/specs/"
+      ]
+    },
+    {
+      "role": "front",
+      "position": 0,
+      "sensor": "omnivision-ov20b",
+      "mp": 20,
+      "aperture": 2.2,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "fixed",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:mi.com/global/product/poco-m8-5g/specs/"
       ]
     }
   ],

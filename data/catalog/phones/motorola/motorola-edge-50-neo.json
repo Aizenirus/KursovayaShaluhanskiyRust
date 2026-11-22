@@ -69,7 +69,7 @@
     {
       "role": "main",
       "position": 0,
-      "sensor": "sony-lyt-700",
+      "sensor": null,
       "mp": 50,
       "aperture": 1.8,
       "focal_mm": null,
@@ -83,6 +83,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:en-us.support.motorola.com/app/answers/detail/a_id/183718",
         "ai_knowledge"
       ]
     },
@@ -103,6 +104,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:en-us.support.motorola.com/app/answers/detail/a_id/183718",
         "ai_knowledge"
       ]
     },
@@ -123,6 +125,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:en-us.support.motorola.com/app/answers/detail/a_id/183718",
         "ai_knowledge"
       ]
     },
@@ -144,6 +147,7 @@
       "_q": "verified",
       "_src": [
         "wikipedia:Motorola_Edge_50_Neo",
+        "manufacturer:en-us.support.motorola.com/app/answers/detail/a_id/183718",
         "ai_knowledge"
       ]
     }

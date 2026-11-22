@@ -57,7 +57,28 @@
       "position": 0,
       "sensor": null,
       "mp": 200,
-      "aperture": null,
+      "aperture": 1.5,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": true,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:oppo.com/en/smartphones/series-find-x/find-x10-pro-max/"
+      ],
+      "sensor_size_inch": "1/1.3"
+    },
+    {
+      "role": "ultrawide",
+      "position": 0,
+      "sensor": null,
+      "mp": 200,
+      "aperture": 2.2,
       "focal_mm": null,
       "fov_deg": null,
       "optical_zoom_x": null,
@@ -67,9 +88,50 @@
       "video_max": null,
       "processing_score": null,
       "processing_basis": null,
-      "_q": "estimated",
+      "_q": "verified",
       "_src": [
-        "project_seed"
+        "manufacturer:oppo.com/en/smartphones/series-find-x/find-x10-pro-max/"
+      ],
+      "sensor_size_inch": "1/1.56"
+    },
+    {
+      "role": "periscope",
+      "position": 0,
+      "sensor": null,
+      "mp": 200,
+      "aperture": 2.1,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:oppo.com/en/smartphones/series-find-x/find-x10-pro-max/"
+      ]
+    },
+    {
+      "role": "front",
+      "position": 0,
+      "sensor": null,
+      "mp": 50,
+      "aperture": null,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "fixed",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:oppo.com/en/smartphones/series-find-x/find-x10-pro-max/"
       ]
     }
   ],

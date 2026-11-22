@@ -55,9 +55,49 @@
     {
       "role": "main",
       "position": 0,
+      "sensor": "xiaomi-light-fusion-950",
+      "mp": 50,
+      "aperture": 1.67,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": true,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:mi.com/global/product/poco-f8-ultra/specs/"
+      ]
+    },
+    {
+      "role": "periscope",
+      "position": 0,
       "sensor": null,
       "mp": 50,
-      "aperture": null,
+      "aperture": 3,
+      "focal_mm": 115,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": true,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:mi.com/global/product/poco-f8-ultra/specs/"
+      ]
+    },
+    {
+      "role": "ultrawide",
+      "position": 0,
+      "sensor": null,
+      "mp": 50,
+      "aperture": 2.4,
       "focal_mm": null,
       "fov_deg": null,
       "optical_zoom_x": null,
@@ -67,9 +107,29 @@
       "video_max": null,
       "processing_score": null,
       "processing_basis": null,
-      "_q": "estimated",
+      "_q": "verified",
       "_src": [
-        "project_seed"
+        "manufacturer:mi.com/global/product/poco-f8-ultra/specs/"
+      ]
+    },
+    {
+      "role": "front",
+      "position": 0,
+      "sensor": null,
+      "mp": 32,
+      "aperture": null,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "fixed",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:mi.com/global/product/poco-f8-ultra/specs/"
       ]
     }
   ],

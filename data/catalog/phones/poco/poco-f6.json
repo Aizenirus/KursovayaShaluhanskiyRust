@@ -81,13 +81,13 @@
     {
       "role": "main",
       "position": 0,
-      "sensor": null,
+      "sensor": "sony-imx882",
       "mp": 50,
       "aperture": 1.59,
       "focal_mm": null,
       "fov_deg": null,
       "optical_zoom_x": null,
-      "ois": true,
+      "ois": false,
       "af": "pdaf",
       "min_focus_cm": null,
       "video_max": null,
@@ -95,15 +95,16 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:mi.com/global/product/poco-f6/specs/",
         "ai_knowledge"
       ]
     },
     {
       "role": "ultrawide",
       "position": 0,
-      "sensor": null,
+      "sensor": "sony-imx355",
       "mp": 8,
-      "aperture": 2.2,
+      "aperture": null,
       "focal_mm": null,
       "fov_deg": null,
       "optical_zoom_x": null,
@@ -115,13 +116,14 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:mi.com/global/product/poco-f6/specs/",
         "ai_knowledge"
       ]
     },
     {
       "role": "front",
       "position": 0,
-      "sensor": null,
+      "sensor": "omnivision-ov20b",
       "mp": 20,
       "aperture": 2.2,
       "focal_mm": null,
@@ -135,6 +137,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:mi.com/global/product/poco-f6/specs/",
         "ai_knowledge"
       ]
     }

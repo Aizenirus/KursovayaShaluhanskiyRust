@@ -137,7 +137,8 @@ CREATE TABLE phone_cameras (
     processing_basis TEXT,
     total_score      INTEGER,                 -- round(0.5·hw + 0.5·processing)
     q                TEXT NOT NULL,
-    src              TEXT
+    src              TEXT,
+    sensor_size_inch TEXT                     -- оптический формат модуля из источника, если сенсор не назван («1/1.56»)
 );
 
 CREATE TABLE camera_summary (

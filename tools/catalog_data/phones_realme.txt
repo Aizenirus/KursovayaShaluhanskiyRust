@@ -23,8 +23,8 @@ realme 13 Pro+ ; 2024-08 ; sd7sg2 ; 6.7 120 AMOLED 2000 ; 5200 80 0 ; 190 8.2 IP
 realme 14 Pro ; 2025-01 ; d7300e ; 6.77 120 AMOLED 4500 ; 6000 45 0 ; 190 7.6 IP69 ; 5g nfc u3 ; 8/256*r27990 12/512 ; M50/1.8/-/O/pd/@imx882:60 D2/2.4/- F16/2.45/-:46 ; none dz10 ; -
 realme 14 Pro+ ; 2025-01 ; sd7sg3 ; 6.83 120 AMOLED 1500 ; 6000 80 0 ; 196 7.99 IP69 ; 5g nfc u3 ; 12/256* 12/512 ; M50/1.88/-/O/pd:66 U8/2.2/-/ff:38 P50/2.65/-/O/pd/@imx882/x3:66 F32/2.45/-:52 ; none dz120 ; -
 realme 14T ; 2025-04 ; d6300 ; 6.67 120 AMOLED 2100 ; 6000 45 0 ; 196 7.97 IP69 ; 5g nfc u2 ; 8/256* ; M50/1.8/-:52 D2/2.4/- F16/2.45/-:42 ; none dz10 ; q:bloatware/1
-realme 15 Pro ; 2025-07 ; sd7g4 ; 6.8 144 AMOLED 6500 ; 7000 80 0 ; 187 7.69 IP69 ; 5g nfc u3 ; 8/256* 12/256 12/512 ; M50/1.8/-/O/pd:64 U50/2.2/-/pd:54 F50/2.4/-:54 ; uw dz20 ; q:excellent_battery/2
-realme 15T ; 2025-09 ; d6400 ; 6.57 120 AMOLED 4000 ; 7000 60 0 ; 181 7.79 IP69 ; 5g nfc u3 ; 8/256* ; M50/1.8/-:52 D2/2.4/- F50/2.4/-:50 ; none dz10 ; q:excellent_battery/2
+realme 15 Pro ; 2025-07 ; sd7g4 ; 6.8 144 AMOLED 6500 ; 7000 80 0 ; 187 7.69 IP69 ; 5g nfc u3 ; 8/256* 12/256 12/512 ; M50/1.8/24/pd/O:64 U50/2.0/-/pd:54 F50/-/-:54 ; uw dz20 ; q:excellent_battery/2 c:manufacturer:realme.com/global/realme-15-pro-5g/specs
+realme 15T ; 2025-09 ; d6400 ; 6.57 120 AMOLED 4000 ; 7000 60 0 ; 181 7.79 IP69 ; 5g nfc u3 ; 8/256* ; M50/1.8/27:52 B2/2.4/22 F50/2.4/-:50 ; none dz10 ; q:excellent_battery/2 c:manufacturer:realme.com/global/realme-15t-5g/specs
 realme C33 ; 2022-09 disc ; ut612 ; 6.5 60 IPS 400 ; 5000 10 0 ; 187 8.3 - ; jack sd u2 ; 3/32 4/64* 4/128 ; M50/1.8/-:36 F5/2.2/-:26 ; none dz4 ; q:bloatware/2
 realme C35 ; 2022-03 disc ; ut616 ; 6.6 60 IPS 480 ; 5000 18 0 ; 189 8.1 - ; nfc jack sd u2 ; 4/64 4/128* ; M50/1.8/-:38 C2/2.4/-:18 F8/2.0/-:30 ; ded dz4 ; q:bloatware/2
 realme C51 ; 2023-07 disc ; ut612 ; 6.74 90 IPS 560 ; 5000 33 0 ; 186 7.99 - ; nfc jack sd u2 ; 4/64 4/128* ; M50/1.8/-:38 F5/2.2/-:26 ; none dz4 ; q:bloatware/2

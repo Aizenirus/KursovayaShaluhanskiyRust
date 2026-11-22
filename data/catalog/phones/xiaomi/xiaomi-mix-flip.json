@@ -81,9 +81,9 @@
     {
       "role": "main",
       "position": 0,
-      "sensor": null,
+      "sensor": "xiaomi-light-fusion-800",
       "mp": 50,
-      "aperture": 1.47,
+      "aperture": 1.7,
       "focal_mm": 23,
       "fov_deg": null,
       "optical_zoom_x": null,
@@ -95,6 +95,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:mi.com/global/product/xiaomi-mix-flip/specs/",
         "ai_knowledge"
       ]
     },
@@ -106,7 +107,7 @@
       "aperture": 2,
       "focal_mm": 47,
       "fov_deg": null,
-      "optical_zoom_x": 2.0,
+      "optical_zoom_x": null,
       "ois": false,
       "af": "pdaf",
       "min_focus_cm": null,
@@ -115,6 +116,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:mi.com/global/product/xiaomi-mix-flip/specs/",
         "ai_knowledge"
       ]
     },
@@ -124,7 +126,7 @@
       "sensor": null,
       "mp": 32,
       "aperture": 2,
-      "focal_mm": null,
+      "focal_mm": 21,
       "fov_deg": null,
       "optical_zoom_x": null,
       "ois": false,
@@ -135,6 +137,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:mi.com/global/product/xiaomi-mix-flip/specs/",
         "ai_knowledge"
       ]
     }

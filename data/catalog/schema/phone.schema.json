@@ -81,6 +81,7 @@
           "role": {"enum": ["main", "ultrawide", "tele", "periscope", "macro", "depth", "mono", "front", "front_ultrawide", "cover"]},
           "position": {"type": "integer", "minimum": 0, "maximum": 5},
           "sensor": {"anyOf": [{"$ref": "#/$defs/slug"}, {"type": "null"}], "description": "slug из sensors.json; неизвестен — null (НЕ выдумывать)."},
+          "sensor_size_inch": {"type": ["string", "null"], "pattern": "^(1|1/[0-9]+(\\.[0-9]+)?)$", "description": "Оптический формат модуля из источника («1/1.56»), когда сенсор не назван; по нему считается «железо»."},
           "mp": {"type": "number", "minimum": 0.3, "maximum": 320},
           "aperture": {"type": ["number", "null"], "minimum": 0.9, "maximum": 5, "description": "Число f: 1.8 для f/1.8."},
           "focal_mm": {"type": ["number", "null"], "minimum": 8, "maximum": 400, "description": "ЭКВИВАЛЕНТНОЕ фокусное расстояние (35 мм), мм."},

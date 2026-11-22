@@ -69,26 +69,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
-        "ai_knowledge"
-      ]
-    },
-    {
-      "role": "ultrawide",
-      "position": 0,
-      "sensor": null,
-      "mp": 12,
-      "aperture": 2.2,
-      "focal_mm": null,
-      "fov_deg": null,
-      "optical_zoom_x": null,
-      "ois": false,
-      "af": "pdaf",
-      "min_focus_cm": null,
-      "video_max": null,
-      "processing_score": 52,
-      "processing_basis": "reviews_rubric",
-      "_q": "estimated",
-      "_src": [
+        "manufacturer:honor.com/global/phones/honor-400-pro/spec/",
         "ai_knowledge"
       ]
     },
@@ -109,6 +90,28 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:honor.com/global/phones/honor-400-pro/spec/",
+        "ai_knowledge"
+      ]
+    },
+    {
+      "role": "ultrawide",
+      "position": 0,
+      "sensor": null,
+      "mp": 12,
+      "aperture": 2.2,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": 52,
+      "processing_basis": "reviews_rubric",
+      "_q": "estimated",
+      "_src": [
+        "manufacturer:honor.com/global/phones/honor-400-pro/spec/",
         "ai_knowledge"
       ]
     },
@@ -117,7 +120,7 @@
       "position": 0,
       "sensor": null,
       "mp": 50,
-      "aperture": 2.1,
+      "aperture": 2,
       "focal_mm": null,
       "fov_deg": null,
       "optical_zoom_x": null,
@@ -129,6 +132,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:honor.com/global/phones/honor-400-pro/spec/",
         "ai_knowledge"
       ]
     }

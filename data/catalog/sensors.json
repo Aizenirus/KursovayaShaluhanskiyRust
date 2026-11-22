@@ -635,5 +635,131 @@
     "_src": [
       "ai_knowledge"
     ]
+  },
+  {
+    "slug": "xiaomi-light-fusion-400",
+    "name": "Xiaomi Light Fusion 400",
+    "vendor": "Xiaomi",
+    "mp": 50,
+    "size_inch": "1/2.88",
+    "diag_mm": null,
+    "pixel_um": null,
+    "tech": [
+      "quad_bayer"
+    ],
+    "_q": "estimated",
+    "_src": [
+      "ai_knowledge"
+    ]
+  },
+  {
+    "slug": "xiaomi-light-fusion-600",
+    "name": "Xiaomi Light Fusion 600",
+    "vendor": "Xiaomi",
+    "mp": 50,
+    "size_inch": "1/1.95",
+    "diag_mm": null,
+    "pixel_um": null,
+    "tech": [
+      "quad_bayer"
+    ],
+    "_q": "estimated",
+    "_src": [
+      "ai_knowledge"
+    ]
+  },
+  {
+    "slug": "xiaomi-light-fusion-800",
+    "name": "Xiaomi Light Fusion 800",
+    "vendor": "Xiaomi",
+    "mp": 50,
+    "size_inch": "1/1.55",
+    "diag_mm": null,
+    "pixel_um": null,
+    "tech": [
+      "quad_bayer"
+    ],
+    "_q": "estimated",
+    "_src": [
+      "ai_knowledge"
+    ]
+  },
+  {
+    "slug": "xiaomi-light-fusion-950",
+    "name": "Xiaomi Light Fusion 950",
+    "vendor": "Xiaomi",
+    "mp": 50,
+    "size_inch": "1/1.31",
+    "diag_mm": null,
+    "pixel_um": null,
+    "tech": [
+      "quad_bayer"
+    ],
+    "_q": "estimated",
+    "_src": [
+      "ai_knowledge"
+    ]
+  },
+  {
+    "slug": "xiaomi-light-fusion-1050l",
+    "name": "Xiaomi Light Fusion 1050L",
+    "vendor": "Xiaomi",
+    "mp": 50,
+    "size_inch": "1",
+    "diag_mm": null,
+    "pixel_um": null,
+    "tech": [
+      "quad_bayer"
+    ],
+    "_q": "estimated",
+    "_src": [
+      "ai_knowledge"
+    ]
+  },
+  {
+    "slug": "samsung-isocell-hpe",
+    "name": "Samsung ISOCELL HPE",
+    "vendor": "Samsung",
+    "mp": 200,
+    "size_inch": "1/1.4",
+    "diag_mm": null,
+    "pixel_um": null,
+    "tech": [
+      "tetra2pixel"
+    ],
+    "_q": "estimated",
+    "_src": [
+      "ai_knowledge"
+    ]
+  },
+  {
+    "slug": "omnivision-ov50m",
+    "name": "OmniVision OV50M",
+    "vendor": "OmniVision",
+    "mp": 50,
+    "size_inch": "1/2.87",
+    "diag_mm": null,
+    "pixel_um": null,
+    "tech": [
+      "quad_bayer"
+    ],
+    "_q": "estimated",
+    "_src": [
+      "ai_knowledge"
+    ]
+  },
+  {
+    "slug": "omnivision-ov20b",
+    "name": "OmniVision OV20B",
+    "vendor": "OmniVision",
+    "mp": 20,
+    "size_inch": "1/4",
+    "diag_mm": null,
+    "pixel_um": null,
+    "tech": [],
+    "_q": "estimated",
+    "_src": [
+      "ai_knowledge"
+    ]
   }
 ]

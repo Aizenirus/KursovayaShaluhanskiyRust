@@ -57,7 +57,7 @@
       "position": 0,
       "sensor": null,
       "mp": 108,
-      "aperture": null,
+      "aperture": 1.7,
       "focal_mm": null,
       "fov_deg": null,
       "optical_zoom_x": null,
@@ -67,10 +67,52 @@
       "video_max": null,
       "processing_score": null,
       "processing_basis": null,
-      "_q": "estimated",
+      "_q": "verified",
       "_src": [
-        "project_seed"
+        "manufacturer:mi.com/global/product/redmi-note-15-5g/specs/"
+      ],
+      "sensor_size_inch": "1/1.67"
+    },
+    {
+      "role": "ultrawide",
+      "position": 0,
+      "sensor": null,
+      "mp": 8,
+      "aperture": 2.2,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:mi.com/global/product/redmi-note-15-5g/specs/"
       ]
+    },
+    {
+      "role": "front",
+      "position": 0,
+      "sensor": null,
+      "mp": 20,
+      "aperture": 2.2,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "fixed",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:mi.com/global/product/redmi-note-15-5g/specs/"
+      ],
+      "sensor_size_inch": "1/4"
     }
   ],
   "camera_features": {

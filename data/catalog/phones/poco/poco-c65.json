@@ -82,11 +82,12 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:mi.com/global/product/poco-c65/specs/",
         "ai_knowledge"
       ]
     },
     {
-      "role": "depth",
+      "role": "macro",
       "position": 0,
       "sensor": null,
       "mp": 2,
@@ -100,9 +101,9 @@
       "video_max": null,
       "processing_score": null,
       "processing_basis": null,
-      "_q": "estimated",
+      "_q": "verified",
       "_src": [
-        "ai_knowledge"
+        "manufacturer:mi.com/global/product/poco-c65/specs/"
       ]
     },
     {
@@ -122,6 +123,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:mi.com/global/product/poco-c65/specs/",
         "ai_knowledge"
       ]
     }

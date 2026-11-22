@@ -58,7 +58,7 @@
       "sensor": null,
       "mp": 50,
       "aperture": 1.8,
-      "focal_mm": null,
+      "focal_mm": 27,
       "fov_deg": null,
       "optical_zoom_x": null,
       "ois": false,
@@ -69,27 +69,28 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:realme.com/global/realme-15t-5g/specs",
         "ai_knowledge"
       ]
     },
     {
-      "role": "depth",
+      "role": "mono",
       "position": 0,
       "sensor": null,
       "mp": 2,
       "aperture": 2.4,
-      "focal_mm": null,
+      "focal_mm": 22,
       "fov_deg": null,
       "optical_zoom_x": null,
       "ois": false,
-      "af": "fixed",
+      "af": "pdaf",
       "min_focus_cm": null,
       "video_max": null,
       "processing_score": null,
       "processing_basis": null,
-      "_q": "estimated",
+      "_q": "verified",
       "_src": [
-        "ai_knowledge"
+        "manufacturer:realme.com/global/realme-15t-5g/specs"
       ]
     },
     {
@@ -109,6 +110,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:realme.com/global/realme-15t-5g/specs",
         "ai_knowledge"
       ]
     }

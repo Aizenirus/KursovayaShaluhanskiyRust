@@ -69,10 +69,10 @@
     {
       "role": "main",
       "position": 0,
-      "sensor": "sony-lyt-828",
+      "sensor": null,
       "mp": 50,
       "aperture": 1.5,
-      "focal_mm": 23,
+      "focal_mm": null,
       "fov_deg": null,
       "optical_zoom_x": null,
       "ois": true,
@@ -83,6 +83,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:oppo.com/en/smartphones/series-find-x/find-x9-pro/specs/",
         "ai_knowledge"
       ]
     },
@@ -92,7 +93,7 @@
       "sensor": null,
       "mp": 50,
       "aperture": 2,
-      "focal_mm": 15,
+      "focal_mm": null,
       "fov_deg": null,
       "optical_zoom_x": null,
       "ois": false,
@@ -103,6 +104,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:oppo.com/en/smartphones/series-find-x/find-x9-pro/specs/",
         "ai_knowledge"
       ]
     },
@@ -112,7 +114,7 @@
       "sensor": null,
       "mp": 200,
       "aperture": 2.1,
-      "focal_mm": 70,
+      "focal_mm": null,
       "fov_deg": null,
       "optical_zoom_x": 3.0,
       "ois": true,
@@ -123,7 +125,28 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:oppo.com/en/smartphones/series-find-x/find-x9-pro/specs/",
         "ai_knowledge"
+      ]
+    },
+    {
+      "role": "mono",
+      "position": 0,
+      "sensor": null,
+      "mp": 2,
+      "aperture": 2.4,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:oppo.com/en/smartphones/series-find-x/find-x9-pro/specs/"
       ]
     },
     {
@@ -136,13 +159,14 @@
       "fov_deg": null,
       "optical_zoom_x": null,
       "ois": false,
-      "af": "fixed",
+      "af": "pdaf",
       "min_focus_cm": null,
       "video_max": null,
       "processing_score": 66,
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:oppo.com/en/smartphones/series-find-x/find-x9-pro/specs/",
         "ai_knowledge"
       ]
     }

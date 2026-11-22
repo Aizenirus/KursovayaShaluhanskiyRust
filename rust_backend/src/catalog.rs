@@ -415,7 +415,8 @@ impl Catalog {
         // камеры: роли в порядке показа
         let rows: Vec<(i64, Camera)> = conn
             .prepare(
-                "SELECT c.phone_id, c.role, c.position, s.name, s.size_inch, s.pixel_um, s.hw_score, c.mp, c.aperture, \
+                "SELECT c.phone_id, c.role, c.position, s.name, COALESCE(s.size_inch, c.sensor_size_inch), s.pixel_um, \
+                 s.hw_score, c.mp, c.aperture, \
                  c.focal_mm, c.fov_deg, c.optical_zoom_x, c.ois, c.af, c.min_focus_cm, c.video_max, c.module_hw_score, \
                  c.processing_score, c.processing_basis, c.total_score, c.q \
                  FROM phone_cameras c LEFT JOIN camera_sensors s ON s.id = c.sensor_id \

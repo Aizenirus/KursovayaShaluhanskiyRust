@@ -82,6 +82,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:honor.com/global/phones/honor-x9d/spec/",
         "ai_knowledge"
       ]
     },
@@ -102,6 +103,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:honor.com/global/phones/honor-x9d/spec/",
         "ai_knowledge"
       ]
     },
@@ -122,6 +124,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:honor.com/global/phones/honor-x9d/spec/",
         "ai_knowledge"
       ]
     }

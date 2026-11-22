@@ -69,7 +69,7 @@
     {
       "role": "main",
       "position": 0,
-      "sensor": "omnivision-ov64b",
+      "sensor": null,
       "mp": 64,
       "aperture": 1.79,
       "focal_mm": null,
@@ -83,8 +83,10 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:mi.com/global/product/poco-m6-pro/specs/",
         "ai_knowledge"
-      ]
+      ],
+      "sensor_size_inch": "1/2"
     },
     {
       "role": "ultrawide",
@@ -103,6 +105,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:mi.com/global/product/poco-m6-pro/specs/",
         "ai_knowledge"
       ]
     },
@@ -123,6 +126,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:mi.com/global/product/poco-m6-pro/specs/",
         "ai_knowledge"
       ]
     },
@@ -143,6 +147,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:mi.com/global/product/poco-m6-pro/specs/",
         "ai_knowledge"
       ]
     }

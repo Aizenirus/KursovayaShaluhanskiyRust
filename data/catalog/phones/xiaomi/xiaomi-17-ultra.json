@@ -56,10 +56,50 @@
     {
       "role": "main",
       "position": 0,
-      "sensor": null,
+      "sensor": "xiaomi-light-fusion-1050l",
+      "mp": 50,
+      "aperture": 1.67,
+      "focal_mm": 23,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": true,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:mi.com/global/product/xiaomi-17-ultra/specs/"
+      ]
+    },
+    {
+      "role": "periscope",
+      "position": 0,
+      "sensor": "samsung-isocell-hpe",
       "mp": 200,
-      "aperture": null,
-      "focal_mm": null,
+      "aperture": 2.39,
+      "focal_mm": 75,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": true,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:mi.com/global/product/xiaomi-17-ultra/specs/"
+      ]
+    },
+    {
+      "role": "ultrawide",
+      "position": 0,
+      "sensor": "samsung-isocell-jn5",
+      "mp": 50,
+      "aperture": 2.2,
+      "focal_mm": 14,
       "fov_deg": null,
       "optical_zoom_x": null,
       "ois": false,
@@ -68,9 +108,30 @@
       "video_max": null,
       "processing_score": null,
       "processing_basis": null,
-      "_q": "estimated",
+      "_q": "verified",
       "_src": [
-        "project_seed"
+        "manufacturer:mi.com/global/product/xiaomi-17-ultra/specs/"
+      ]
+    },
+    {
+      "role": "front",
+      "position": 0,
+      "sensor": "omnivision-ov50m",
+      "mp": 50,
+      "aperture": 2.2,
+      "focal_mm": 21,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "wikipedia:Xiaomi_17",
+        "manufacturer:mi.com/global/product/xiaomi-17-ultra/specs/"
       ]
     }
   ],
