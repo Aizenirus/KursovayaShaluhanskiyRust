@@ -101,6 +101,9 @@ NEW_SOURCES = [
     {"id": "techrepublic", "name": "TechRepublic", "url": "https://www.techrepublic.com", "kind": "review", "reliability": 3},
     {"id": "mobiles91", "name": "91mobiles", "url": "https://www.91mobiles.com", "kind": "spec_db", "reliability": 3},
     {"id": "beebom", "name": "Beebom", "url": "https://beebom.com", "kind": "review", "reliability": 3},
+    {"id": "fonearena", "name": "FoneArena", "url": "https://www.fonearena.com", "kind": "review", "reliability": 3},
+    {"id": "digitalcameraworld", "name": "Digital Camera World", "url": "https://www.digitalcameraworld.com",
+     "kind": "review", "reliability": 4},
 ]
 
 ROLE = {"M": "main", "U": "ultrawide", "T": "tele", "P": "periscope", "C": "macro", "D": "depth", "B": "mono",

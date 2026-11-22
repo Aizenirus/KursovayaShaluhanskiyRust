@@ -11,19 +11,19 @@
   "availability_ru": "official",
   "form_factor": "bar",
   "in_ml": true,
-  "chipset": null,
+  "chipset": "snapdragon-8-elite",
   "specs": {
     "screen_in": 6.57,
     "cover_screen_in": null,
     "refresh_hz": 120,
-    "display_type": null,
+    "display_type": "OLED",
     "peak_nits": null,
     "battery_mah": 7000,
     "charge_w": 80,
-    "wireless_w": null,
-    "weight_g": 205,
-    "thickness_mm": null,
-    "ip_rating": null,
+    "wireless_w": 50,
+    "weight_g": 200,
+    "thickness_mm": 7.8,
+    "ip_rating": "IP69",
     "has_5g": true,
     "nfc": true,
     "esim": true,
@@ -33,7 +33,8 @@
     "update_years": null,
     "_q": "estimated",
     "_src": [
-      "project_seed"
+      "manufacturer:honor.com/kw-en/phones/honor-600-pro/",
+      "digitalcameraworld:digitalcameraworld.com/tech/android-phones/honor-600-pro-review"
     ]
   },
   "variants": [
@@ -57,6 +58,27 @@
       "position": 0,
       "sensor": null,
       "mp": 200,
+      "aperture": 1.9,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": true,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": 80,
+      "processing_basis": "reviews_rubric",
+      "_q": "estimated",
+      "_src": [
+        "manufacturer:honor.com/kw-en/phones/honor-600-pro/",
+        "digitalcameraworld:digitalcameraworld.com/tech/android-phones/honor-600-pro-review"
+      ]
+    },
+    {
+      "role": "ultrawide",
+      "position": 0,
+      "sensor": null,
+      "mp": 12,
       "aperture": null,
       "focal_mm": null,
       "fov_deg": null,
@@ -65,22 +87,68 @@
       "af": "pdaf",
       "min_focus_cm": null,
       "video_max": null,
+      "processing_score": 55,
+      "processing_basis": "reviews_rubric",
+      "_q": "estimated",
+      "_src": [
+        "manufacturer:honor.com/kw-en/phones/honor-600-pro/",
+        "digitalcameraworld:digitalcameraworld.com/tech/android-phones/honor-600-pro-review"
+      ]
+    },
+    {
+      "role": "periscope",
+      "position": 0,
+      "sensor": null,
+      "mp": 50,
+      "aperture": 2.8,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": 3.5,
+      "ois": true,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
       "processing_score": null,
       "processing_basis": null,
       "_q": "estimated",
       "_src": [
-        "project_seed"
+        "manufacturer:honor.com/kw-en/phones/honor-600-pro/",
+        "digitalcameraworld:digitalcameraworld.com/tech/android-phones/honor-600-pro-review"
+      ]
+    },
+    {
+      "role": "front",
+      "position": 0,
+      "sensor": null,
+      "mp": 50,
+      "aperture": 2,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "fixed",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "estimated",
+      "_src": [
+        "manufacturer:honor.com/kw-en/phones/honor-600-pro/",
+        "digitalcameraworld:digitalcameraworld.com/tech/android-phones/honor-600-pro-review"
       ]
     }
   ],
   "camera_features": {
-    "macro_mode": "none",
+    "macro_mode": "ultrawide_af",
     "macro_min_focus_cm": null,
     "lossless_zoom_x": null,
     "max_digital_zoom_x": null,
     "dxomark": null,
-    "_q": "unknown",
-    "_src": []
+    "_q": "estimated",
+    "_src": [
+      "manufacturer:honor.com/kw-en/phones/honor-600-pro/",
+      "digitalcameraworld:digitalcameraworld.com/tech/android-phones/honor-600-pro-review"
+    ]
   },
   "quirks": [],
   "quirks_checked": false,

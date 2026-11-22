@@ -145,7 +145,13 @@ def main():
     db.init_db()
     phones = db.get_phones()
     pipe = PhonePipeline.load()
-    if pipe is None or len(pipe.phones_) != len(phones):
+    # переобучать при любой правке данных, а не только при смене числа моделей: иначе новые оценки камер,
+    # цены или характеристики молча не попадали в model.json
+    cols = ["id", "model", *db.NUMERIC_COLS, db.CAMERA_SCORE, db.RELEASE]
+    same = (pipe is not None and len(pipe.phones_) == len(phones)
+            and pipe.phones_.reindex(columns=cols).reset_index(drop=True)
+            .equals(phones.reindex(columns=cols).reset_index(drop=True)))
+    if not same:
         print("обучаю конвейер…")
         pipe = PhonePipeline().fit(phones, db.get_liked_feedback(), db.get_liked_feedback(False))
         pipe.save()

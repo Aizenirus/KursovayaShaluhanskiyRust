@@ -5,25 +5,25 @@
   "full_name": "OnePlus 15T",
   "aliases": [],
   "os": "Android",
-  "release_date": null,
+  "release_date": "2026-03",
   "year": 2026,
   "status": "on_sale",
   "availability_ru": "parallel_import",
   "form_factor": "bar",
   "in_ml": true,
-  "chipset": null,
+  "chipset": "snapdragon-8-elite-gen-5",
   "specs": {
     "screen_in": 6.32,
     "cover_screen_in": null,
     "refresh_hz": 165,
-    "display_type": null,
+    "display_type": "AMOLED",
     "peak_nits": null,
     "battery_mah": 7500,
     "charge_w": 100,
-    "wireless_w": null,
-    "weight_g": 195,
-    "thickness_mm": null,
-    "ip_rating": null,
+    "wireless_w": 50,
+    "weight_g": 194,
+    "thickness_mm": 8.4,
+    "ip_rating": "IP69",
     "has_5g": true,
     "nfc": true,
     "esim": false,
@@ -33,7 +33,8 @@
     "update_years": null,
     "_q": "estimated",
     "_src": [
-      "project_seed"
+      "notebookcheck:notebookcheck.net/OnePlus-15T-Review-Incredible-battery-life-makes-the-compact-smartphone-competition-pale-in-comparison.1282926.0.html",
+      "beebom:gadgets.beebom.com/news/oneplus-15t-launched-in-china"
     ]
   },
   "variants": [
@@ -55,13 +56,34 @@
     {
       "role": "main",
       "position": 0,
-      "sensor": null,
+      "sensor": "sony-imx906",
       "mp": 50,
-      "aperture": null,
-      "focal_mm": null,
+      "aperture": 1.8,
+      "focal_mm": 24,
       "fov_deg": null,
       "optical_zoom_x": null,
-      "ois": false,
+      "ois": true,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": 74,
+      "processing_basis": "reviews_rubric",
+      "_q": "estimated",
+      "_src": [
+        "notebookcheck:notebookcheck.net/OnePlus-15T-Review-Incredible-battery-life-makes-the-compact-smartphone-competition-pale-in-comparison.1282926.0.html",
+        "beebom:gadgets.beebom.com/news/oneplus-15t-launched-in-china"
+      ]
+    },
+    {
+      "role": "periscope",
+      "position": 0,
+      "sensor": "samsung-isocell-jn5",
+      "mp": 50,
+      "aperture": 2.8,
+      "focal_mm": 85,
+      "fov_deg": null,
+      "optical_zoom_x": 3.5,
+      "ois": true,
       "af": "pdaf",
       "min_focus_cm": null,
       "video_max": null,
@@ -69,7 +91,29 @@
       "processing_basis": null,
       "_q": "estimated",
       "_src": [
-        "project_seed"
+        "notebookcheck:notebookcheck.net/OnePlus-15T-Review-Incredible-battery-life-makes-the-compact-smartphone-competition-pale-in-comparison.1282926.0.html",
+        "beebom:gadgets.beebom.com/news/oneplus-15t-launched-in-china"
+      ]
+    },
+    {
+      "role": "front",
+      "position": 0,
+      "sensor": null,
+      "mp": 16,
+      "aperture": 2.4,
+      "focal_mm": 23,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "fixed",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "estimated",
+      "_src": [
+        "notebookcheck:notebookcheck.net/OnePlus-15T-Review-Incredible-battery-life-makes-the-compact-smartphone-competition-pale-in-comparison.1282926.0.html",
+        "beebom:gadgets.beebom.com/news/oneplus-15t-launched-in-china"
       ]
     }
   ],
@@ -79,8 +123,11 @@
     "lossless_zoom_x": null,
     "max_digital_zoom_x": null,
     "dxomark": null,
-    "_q": "unknown",
-    "_src": []
+    "_q": "estimated",
+    "_src": [
+      "notebookcheck:notebookcheck.net/OnePlus-15T-Review-Incredible-battery-life-makes-the-compact-smartphone-competition-pale-in-comparison.1282926.0.html",
+      "beebom:gadgets.beebom.com/news/oneplus-15t-launched-in-china"
+    ]
   },
   "quirks": [],
   "quirks_checked": false,

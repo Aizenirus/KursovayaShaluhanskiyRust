@@ -15,9 +15,11 @@ if errorlevel 1 (
   exit /b 1
 )
 
-rem запущенный сервер этой версии держит exe-файл, и сборка не сможет его заменить — сначала останавливаем его
-rem (только процесс на порту 8081; основная версия на 8080 не трогается)
+rem запущенный сервер этой версии держит exe-файл, и сборка не сможет его заменить — сначала останавливаем его:
+rem процесс на порту 8081 и любой сервер, запущенный именно из этой папки (на каком бы порту он ни работал);
+rem основная версия на 8080 из другой папки не трогается
 for /f "tokens=5" %%p in ('netstat -ano ^| findstr ":8081 " ^| findstr LISTENING') do taskkill /PID %%p /F >nul 2>nul
+powershell -NoProfile -Command "Get-Process phonepicker-server -ErrorAction SilentlyContinue | Where-Object { $_.Path -eq '%~dp0target\release\phonepicker-server.exe' } | Stop-Process -Force" >nul 2>nul
 timeout /t 1 /nobreak >nul
 
 rem если есть Python — пересобрать каталог из data\catalog (иначе используется готовый catalog.db)

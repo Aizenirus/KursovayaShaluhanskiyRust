@@ -5,25 +5,25 @@
   "full_name": "OPPO Find X9s Pro",
   "aliases": [],
   "os": "Android",
-  "release_date": null,
+  "release_date": "2026-04",
   "year": 2026,
   "status": "on_sale",
   "availability_ru": "official",
   "form_factor": "bar",
   "in_ml": true,
-  "chipset": null,
+  "chipset": "dimensity-9500",
   "specs": {
     "screen_in": 6.32,
     "cover_screen_in": null,
     "refresh_hz": 144,
-    "display_type": null,
-    "peak_nits": null,
-    "battery_mah": 7000,
+    "display_type": "AMOLED",
+    "peak_nits": 1800,
+    "battery_mah": 7025,
     "charge_w": 80,
-    "wireless_w": null,
-    "weight_g": 195,
-    "thickness_mm": null,
-    "ip_rating": null,
+    "wireless_w": 50,
+    "weight_g": 198,
+    "thickness_mm": 8.4,
+    "ip_rating": "IP69",
     "has_5g": true,
     "nfc": true,
     "esim": false,
@@ -33,7 +33,8 @@
     "update_years": null,
     "_q": "estimated",
     "_src": [
-      "project_seed"
+      "notebookcheck:notebookcheck.net/Oppo-Find-X9s-Pro-Review-Mini-flagship-makes-Galaxy-S26-look-bad-in-key-areas.1316696.0.html",
+      "fonearena:fonearena.com/blog/480725/oppo-find-x9s-pro-price-specifications.html"
     ]
   },
   "variants": [
@@ -55,10 +56,31 @@
     {
       "role": "main",
       "position": 0,
-      "sensor": null,
+      "sensor": "samsung-isocell-hp9",
       "mp": 200,
-      "aperture": null,
-      "focal_mm": null,
+      "aperture": 1.6,
+      "focal_mm": 23,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": true,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": 80,
+      "processing_basis": "reviews_rubric",
+      "_q": "estimated",
+      "_src": [
+        "notebookcheck:notebookcheck.net/Oppo-Find-X9s-Pro-Review-Mini-flagship-makes-Galaxy-S26-look-bad-in-key-areas.1316696.0.html",
+        "fonearena:fonearena.com/blog/480725/oppo-find-x9s-pro-price-specifications.html"
+      ]
+    },
+    {
+      "role": "ultrawide",
+      "position": 0,
+      "sensor": "samsung-isocell-jn5",
+      "mp": 50,
+      "aperture": 2,
+      "focal_mm": 15,
       "fov_deg": null,
       "optical_zoom_x": null,
       "ois": false,
@@ -69,18 +91,64 @@
       "processing_basis": null,
       "_q": "estimated",
       "_src": [
-        "project_seed"
+        "notebookcheck:notebookcheck.net/Oppo-Find-X9s-Pro-Review-Mini-flagship-makes-Galaxy-S26-look-bad-in-key-areas.1316696.0.html",
+        "fonearena:fonearena.com/blog/480725/oppo-find-x9s-pro-price-specifications.html"
+      ]
+    },
+    {
+      "role": "periscope",
+      "position": 0,
+      "sensor": "samsung-isocell-hp5",
+      "mp": 200,
+      "aperture": 2.6,
+      "focal_mm": 65,
+      "fov_deg": null,
+      "optical_zoom_x": 2.8,
+      "ois": true,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": 80,
+      "processing_basis": "reviews_rubric",
+      "_q": "estimated",
+      "_src": [
+        "notebookcheck:notebookcheck.net/Oppo-Find-X9s-Pro-Review-Mini-flagship-makes-Galaxy-S26-look-bad-in-key-areas.1316696.0.html",
+        "fonearena:fonearena.com/blog/480725/oppo-find-x9s-pro-price-specifications.html"
+      ]
+    },
+    {
+      "role": "front",
+      "position": 0,
+      "sensor": null,
+      "mp": 32,
+      "aperture": 2.4,
+      "focal_mm": 21,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "fixed",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "estimated",
+      "_src": [
+        "notebookcheck:notebookcheck.net/Oppo-Find-X9s-Pro-Review-Mini-flagship-makes-Galaxy-S26-look-bad-in-key-areas.1316696.0.html",
+        "fonearena:fonearena.com/blog/480725/oppo-find-x9s-pro-price-specifications.html"
       ]
     }
   ],
   "camera_features": {
-    "macro_mode": "none",
+    "macro_mode": "tele_macro",
     "macro_min_focus_cm": null,
     "lossless_zoom_x": null,
     "max_digital_zoom_x": null,
     "dxomark": null,
-    "_q": "unknown",
-    "_src": []
+    "_q": "estimated",
+    "_src": [
+      "notebookcheck:notebookcheck.net/Oppo-Find-X9s-Pro-Review-Mini-flagship-makes-Galaxy-S26-look-bad-in-key-areas.1316696.0.html",
+      "fonearena:fonearena.com/blog/480725/oppo-find-x9s-pro-price-specifications.html"
+    ]
   },
   "quirks": [],
   "quirks_checked": false,

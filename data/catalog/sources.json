@@ -264,5 +264,19 @@
     "url": "https://beebom.com",
     "kind": "review",
     "reliability": 3
+  },
+  {
+    "id": "fonearena",
+    "name": "FoneArena",
+    "url": "https://www.fonearena.com",
+    "kind": "review",
+    "reliability": 3
+  },
+  {
+    "id": "digitalcameraworld",
+    "name": "Digital Camera World",
+    "url": "https://www.digitalcameraworld.com",
+    "kind": "review",
+    "reliability": 4
   }
 ]

@@ -416,6 +416,22 @@
     ]
   },
   {
+    "slug": "samsung-isocell-hp5",
+    "name": "Samsung ISOCELL HP5",
+    "vendor": "Samsung",
+    "mp": 200,
+    "size_inch": "1/1.56",
+    "diag_mm": null,
+    "pixel_um": null,
+    "tech": [
+      "tetra2pixel"
+    ],
+    "_q": "estimated",
+    "_src": [
+      "ai_knowledge"
+    ]
+  },
+  {
     "slug": "samsung-isocell-hm6",
     "name": "Samsung ISOCELL HM6",
     "vendor": "Samsung",

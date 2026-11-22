@@ -26,6 +26,7 @@ hp1     | Samsung ISOCELL HP1 | Samsung | 200 | 1/1.22 | 0.64 | tetra2pixel
 hp2     | Samsung ISOCELL HP2 | Samsung | 200 | 1/1.3 | 0.6 | tetra2pixel
 hp3     | Samsung ISOCELL HP3 | Samsung | 200 | 1/1.4 | 0.56 | tetra2pixel
 hp9     | Samsung ISOCELL HP9 | Samsung | 200 | 1/1.4 | 0.56 | tetra2pixel
+hp5     | Samsung ISOCELL HP5 | Samsung | 200 | 1/1.56 | - | tetra2pixel
 hm6     | Samsung ISOCELL HM6 | Samsung | 108 | 1/1.67 | 0.64 | nonacell
 hm3     | Samsung ISOCELL HM3 | Samsung | 108 | 1/1.33 | 0.8 | nonacell
 hm2     | Samsung ISOCELL HM2 | Samsung | 108 | 1/1.52 | 0.7 | nonacell

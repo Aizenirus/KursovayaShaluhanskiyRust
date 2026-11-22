@@ -509,8 +509,14 @@ def build(files, refs_raw, rep: Report) -> dict:
         front_s = best("front", "front_ultrawide")
         macro_s = {"dedicated": best("macro"), "ultrawide_af": uw_s and int(round(uw_s * 0.9)),
                    "tele_macro": tele_s, "none": 0}[cf["macro_mode"]] or 0
-        overall = None if main_s is None else int(round(0.5 * main_s + 0.2 * (uw_s or 0) + 0.2 * (tele_s or 0)
-                                                         + 0.1 * (front_s or 0)))
+        # Отсутствующий модуль = 0 (раздел 7.4 ТЗ). Модуль, который у телефона ЕСТЬ, но без оценки (нет ни сенсора
+        # с диафрагмой, ни обработки), в итог не идёт: веса остальных пересчитываются. Иначе дописанный по источнику
+        # телевик без оценки снижал итог так же, как его отсутствие, и заполнение данных «наказывало» модель.
+        present = {c["role"] for c in cams}
+        parts = [(0.5, main_s, {"main"}), (0.2, uw_s, {"ultrawide"}), (0.2, tele_s, {"tele", "periscope"}),
+                 (0.1, front_s, {"front", "front_ultrawide"})]
+        used = [(w, s or 0) for w, s, roles in parts if s is not None or not (roles & present)]
+        overall = None if main_s is None else int(round(sum(w * s for w, s in used) / sum(w for w, _ in used)))
         opt = max((c["_zoom"] or 1.0 for c in cams if c["role"] in ("tele", "periscope")), default=1.0)
         conn.execute("INSERT INTO camera_summary VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
                      (pid, sum(1 for c in cams if c["role"] in REAR), opt, cf.get("lossless_zoom_x"),
