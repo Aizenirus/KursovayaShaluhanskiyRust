@@ -35,7 +35,7 @@ Zenfone 12 Ultra ; 2025-02 ; sd8e ; 6.78 144 AMOLED 2500 ; 5500 65 15 ; 220 8.9 
 @brand nubia
 nubia Z50 Ultra ; 2023-03 disc ; sd8g2 ; 6.8 120 AMOLED 1000 ; 5000 80 0 ; 228 8.9 - ; 5g nfc u3 ; 12/256* ; M64/1.6/35/O/pd/@imx787:70 U50/2.2/-/pd:58 P64/3.3/85/O/x3.3:60 F16/2.0/-:38 ; uw dz30 ; -
 nubia Z60 Ultra ; 2024-01 disc ; sd8g3 ; 6.8 120 AMOLED 1500 ; 6000 80 0 ; 246 8.8 IP68 ; 5g nfc u3 ; 12/256* 16/512 ; M50/1.59/35/O/pd/@lyt800:72 U50/2.2/-/pd:58 P64/3.3/85/O/x3.3:60 F12/2.0/-:40 ; uw dz30 ; -
-nubia Z70 Ultra ; 2024-11 ; sd8e ; 6.85 144 AMOLED 2000 ; 6150 80 0 ; 247 8.6 IP69 ; 5g nfc u3 ; 12/256 16/512* ; M50/1.59/35/O/pd/@imx906:74 U50/2.0/-/pd:58 P64/2.48/85/O/x3.3:62 F16/2.0/-:42 ; uw dz30 ; -
+nubia Z70 Ultra ; 2024-11 ; sd8e ; 6.85 144 AMOLED 2000 ; 6150 80 0 ; 247 8.6 IP69 ; 5g nfc u3 ; 12/256 16/512* ; M50/1.59/35/pd/O/@imx906:74 U50/2.0/18/pd:58 T64/2.48/70/O/@ov64b/x2:62 F16/2.0/-/ff:42 ; uw dz30 ; c:notebookcheck:notebookcheck.net/Nubia-Z70-Ultra.926630.0.html
 nubia Z70S Ultra ; 2025-04 ; sd8e ; 6.85 144 AMOLED 2000 ; 6600 80 0 ; 240 8.7 IP69 ; 5g nfc u3 ; 12/256* ; M50/1.6/35/O/pd:74 U50/2.0/-/pd:58 P64/2.48/85/O/x3.3:62 F16/2.0/-:42 ; uw dz30 ; -
 nubia Flip 2 ; 2025-01 ru=no ; d7300x ; 6.9/3.0 120 OLED 1400 ; 4300 33 0 ; 191 7.4 - ; 5g nfc u2 ff=flip ; 8/256* ; M50/1.6/-:56 D2/2.4/- F32/2.0/-:46 ; none dz10 ; -
 @brand redmagic

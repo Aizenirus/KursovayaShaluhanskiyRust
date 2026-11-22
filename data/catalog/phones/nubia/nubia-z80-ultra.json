@@ -57,8 +57,8 @@
       "position": 0,
       "sensor": null,
       "mp": 50,
-      "aperture": null,
-      "focal_mm": null,
+      "aperture": 1.7,
+      "focal_mm": 35,
       "fov_deg": null,
       "optical_zoom_x": null,
       "ois": false,
@@ -67,9 +67,69 @@
       "video_max": null,
       "processing_score": null,
       "processing_basis": null,
-      "_q": "estimated",
+      "_q": "verified",
       "_src": [
-        "project_seed"
+        "notebookcheck:notebookcheck.net/Nubia-Z80-Ultra.1182276.0.html"
+      ]
+    },
+    {
+      "role": "tele",
+      "position": 0,
+      "sensor": null,
+      "mp": 64,
+      "aperture": 2.5,
+      "focal_mm": 70,
+      "fov_deg": null,
+      "optical_zoom_x": 2.7,
+      "ois": false,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "notebookcheck:notebookcheck.net/Nubia-Z80-Ultra.1182276.0.html"
+      ]
+    },
+    {
+      "role": "ultrawide",
+      "position": 0,
+      "sensor": null,
+      "mp": 50,
+      "aperture": 1.8,
+      "focal_mm": 18,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "notebookcheck:notebookcheck.net/Nubia-Z80-Ultra.1182276.0.html"
+      ]
+    },
+    {
+      "role": "front",
+      "position": 0,
+      "sensor": null,
+      "mp": 16,
+      "aperture": 2,
+      "focal_mm": 24,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "fixed",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "notebookcheck:notebookcheck.net/Nubia-Z80-Ultra.1182276.0.html"
       ]
     }
   ],

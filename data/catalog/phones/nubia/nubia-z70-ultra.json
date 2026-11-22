@@ -82,6 +82,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "notebookcheck:notebookcheck.net/Nubia-Z70-Ultra.926630.0.html",
         "ai_knowledge"
       ]
     },
@@ -91,7 +92,7 @@
       "sensor": null,
       "mp": 50,
       "aperture": 2,
-      "focal_mm": null,
+      "focal_mm": 18,
       "fov_deg": null,
       "optical_zoom_x": null,
       "ois": false,
@@ -102,18 +103,19 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "notebookcheck:notebookcheck.net/Nubia-Z70-Ultra.926630.0.html",
         "ai_knowledge"
       ]
     },
     {
-      "role": "periscope",
+      "role": "tele",
       "position": 0,
-      "sensor": null,
+      "sensor": "omnivision-ov64b",
       "mp": 64,
       "aperture": 2.48,
-      "focal_mm": 85,
+      "focal_mm": 70,
       "fov_deg": null,
-      "optical_zoom_x": 3.3,
+      "optical_zoom_x": 2.0,
       "ois": true,
       "af": "pdaf",
       "min_focus_cm": null,
@@ -122,6 +124,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "notebookcheck:notebookcheck.net/Nubia-Z70-Ultra.926630.0.html",
         "ai_knowledge"
       ]
     },
@@ -142,6 +145,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "notebookcheck:notebookcheck.net/Nubia-Z70-Ultra.926630.0.html",
         "ai_knowledge"
       ]
     }

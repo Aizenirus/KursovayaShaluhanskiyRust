@@ -95,6 +95,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:realme.com/in/realme-gt-7t-5g/specs",
         "ai_knowledge"
       ]
     },
@@ -115,13 +116,14 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:realme.com/in/realme-gt-7t-5g/specs",
         "ai_knowledge"
       ]
     },
     {
       "role": "front",
       "position": 0,
-      "sensor": null,
+      "sensor": "sony-imx615",
       "mp": 32,
       "aperture": 2,
       "focal_mm": null,
@@ -135,6 +137,7 @@
       "processing_basis": "reviews_rubric",
       "_q": "estimated",
       "_src": [
+        "manufacturer:realme.com/in/realme-gt-7t-5g/specs",
         "ai_knowledge"
       ]
     }
