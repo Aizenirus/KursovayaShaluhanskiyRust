@@ -1,0 +1,195 @@
+{
+ "announced": "2024, September 09",
+ "battery_mah": 4685,
+ "brand": "Apple",
+ "cached": false,
+ "chipset": "Apple A18 Pro (3 nm)",
+ "credits_used": 1,
+ "dimensions_mm": {
+  "height": 163,
+  "thickness": 8.3,
+  "width": 77.6
+ },
+ "display_inches": 6.9,
+ "display_ppi": 460,
+ "display_resolution": {
+  "height": 2868,
+  "width": 1320
+ },
+ "fans": 687,
+ "fetched_at": "2026-11-19T12:29:33.852Z",
+ "highlights": {
+  "battery": "4685",
+  "body": "227g, 8.3mm thickness",
+  "camera_mp": "48",
+  "charging": "PD2.025W",
+  "chipset": "Apple A18 Pro",
+  "display_resolution": "1320x2868 pixels",
+  "display_size": "6.9\"",
+  "os": "iOS 18, up to iOS 27.2",
+  "ram": "8",
+  "released": "Released 2024, September 20",
+  "storage": "256GB/512GB/1TB storage, no card slot",
+  "video": "2160p"
+ },
+ "hits": 13691883,
+ "id": 13123,
+ "image": "https://fdn2.gsmarena.com/vv/bigpic/apple-iphone-16-pro-max.jpg",
+ "main_camera_mp": 48,
+ "name": "Apple iPhone 16 Pro Max",
+ "pictures_url": "https://www.gsmarena.com/apple_iphone_16_pro_max-pictures-13123.php",
+ "popularity_percent": 19,
+ "price": "$ 659.49 / £ 654.99 / € 797.19",
+ "price_list": [
+  "$ 659.49",
+  "£ 654.99",
+  "€ 797.19"
+ ],
+ "prices_url": "https://www.gsmarena.com/apple_iphone_16_pro_max-price-13123.php",
+ "ram_options_gb": [
+  8
+ ],
+ "reviews_url": "https://www.gsmarena.com/apple_iphone_16_pro_max-reviews-13123.php",
+ "selfie_camera_mp": 12,
+ "spec_keys": {
+  "batdescription1": "Li-Ion 4685 mAh",
+  "batlife2": "Active use score 17:18h",
+  "bluetooth": "5.3, A2DP, LE",
+  "bodyother": "IP68 dust tight and water resistant (immersible up to 6m for 30 min)",
+  "build": "Glass front (Ceramic Shield), glass back, titanium frame (grade 5)",
+  "cam1features": "Dual-LED dual-tone flash, HDR (photo/panorama)",
+  "cam1modules": "48 MP, f/1.8, 24mm (wide), 1/1.28\", 1.22µm, dual pixel PDAF, sensor-shift OIS\n\r\n12 MP, f/2.8, 120mm (periscope telephoto), 1/3.06\", 1.12µm, dual pixel PDAF, 3D sensor‑shift OIS, 5x optical zoom\n\r\n48 MP, f/2.2, 13mm (ultrawide), 1/2.55\", 0.7µm, PDAF\n\r\nTOF 3D LiDAR scanner (depth)",
+  "cam1video": "4K@24/25/30/60/100/120fps, 1080p@25/30/60/120/240fps, 10-bit HDR, Dolby Vision HDR (up to 60fps), ProRes, 3D (spatial) video/audio, stereo sound rec.",
+  "cam2features": "HDR, Dolby Vision HDR, 3D (spatial) audio, stereo sound rec.",
+  "cam2modules": "12 MP, f/1.9, 23mm (wide), 1/3.6\", 1.0µm, PDAF, OIS\n\r\nSL 3D, (depth/biometrics sensor)",
+  "cam2video": "4K@24/25/30/60fps, 1080p@25/30/60/120fps, gyro-EIS",
+  "chipset": "Apple A18 Pro (3 nm)",
+  "colors": "Black Titanium, White Titanium, Natural Titanium, Desert Titanium",
+  "cpu": "Hexa-core (2x4.05 GHz + 4x2.42 GHz)",
+  "dimensions": "163 x 77.6 x 8.3 mm (6.42 x 3.06 x 0.33 in)",
+  "displayprotection": "Ceramic Shield glass (2024 gen)",
+  "displayresolution": "1320 x 2868 pixels, 19.5:9 ratio (~460 ppi density)",
+  "displaysize": "6.9 inches, 115.6 cm2 (~91.4% screen-to-body ratio)",
+  "displaytype": "LTPO Super Retina XDR OLED, 120Hz, HDR10, Dolby Vision, 1000 nits (typ), 2000 nits (HBM)",
+  "featuresother": "Ultra Wideband (UWB) support (gen2 chip)\n\r\nEmergency SOS, Messages and Find My via satellite",
+  "gps": "GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS, NavIC",
+  "gpu": "Apple GPU (6-core graphics)",
+  "internalmemory": "256GB 8GB RAM, 512GB 8GB RAM, 1TB 8GB RAM",
+  "memoryother": "NVMe",
+  "memoryslot": "No",
+  "models": "A3296, A3084, A3295, A3297, iPhone17,2",
+  "net2g": "GSM 850 / 900 / 1800 / 1900",
+  "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+  "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 30, 32, 34, 38, 39, 40, 41, 42, 48, 53, 66 - A3296",
+  "net5g": "1, 2, 3, 5, 7, 8, 12, 20, 25, 26, 28, 30, 38, 40, 41, 48, 53, 66, 70, 75, 76, 77, 78, 79 SA/NSA/Sub6 - A3296",
+  "nettech": "GSM / CDMA / HSPA / EVDO / LTE / 5G",
+  "nfc": "Yes",
+  "os": "iOS 18, upgradable to iOS 27.2",
+  "price": "$ 659.49 / £ 654.99 / € 797.19",
+  "radio": "No",
+  "sar-eu": "1.22 W/kg (head) 1.45 W/kg (body)",
+  "sar-us": "1.01 W/kg (head) 1.15 W/kg (body)",
+  "sensors": "Face ID, accelerometer, gyro, proximity, compass, barometer",
+  "sim": "· Nano-SIM + eSIM + eSIM (max 2 at a time; International)\n· eSIM + eSIM (8 or more, max 2 at a time; USA)\n· Nano-SIM + Nano-SIM (China)",
+  "speed": "HSPA, LTE, 5G, EV-DO Rev.A 3.1 Mbps",
+  "status": "Available. Released 2024, September 20",
+  "tbench": "AnTuTu: 1838828 (v10), 1740422 (v11)\n\r\nGeekBench: 8606 (v6)\n\r\n3DMark: 4731 (Wild Life Extreme)",
+  "usb": "USB Type-C 3.2 Gen 2, DisplayPort",
+  "weight": "227 g (8.01 oz)",
+  "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band, hotspot",
+  "year": "2024, September 09"
+ },
+ "specs": {
+  "Battery": {
+   "Charging": "Wired, PD2.0, 50% in 30 min\n\r\n25W wireless MagSafe/Qi2, 50% in 30 min (15W - China)\n\r\n4.5W reverse wired",
+   "Type": "Li-Ion 4685 mAh"
+  },
+  "Body": {
+   "Build": "Glass front (Ceramic Shield), glass back, titanium frame (grade 5)",
+   "Dimensions": "163 x 77.6 x 8.3 mm (6.42 x 3.06 x 0.33 in)",
+   "SIM": "· Nano-SIM + eSIM + eSIM (max 2 at a time; International)\n· eSIM + eSIM (8 or more, max 2 at a time; USA)\n· Nano-SIM + Nano-SIM (China)\nIP68 dust tight and water resistant (immersible up to 6m for 30 min)",
+   "Weight": "227 g (8.01 oz)"
+  },
+  "Comms": {
+   "Bluetooth": "5.3, A2DP, LE",
+   "NFC": "Yes",
+   "Positioning": "GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS, NavIC",
+   "Radio": "No",
+   "USB": "USB Type-C 3.2 Gen 2, DisplayPort",
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band, hotspot"
+  },
+  "Display": {
+   "Protection": "Ceramic Shield glass (2024 gen)",
+   "Resolution": "1320 x 2868 pixels, 19.5:9 ratio (~460 ppi density)",
+   "Size": "6.9 inches, 115.6 cm2 (~91.4% screen-to-body ratio)",
+   "Type": "LTPO Super Retina XDR OLED, 120Hz, HDR10, Dolby Vision, 1000 nits (typ), 2000 nits (HBM)"
+  },
+  "EU LABEL": {
+   "Battery": "48:00h endurance, 1000 cycles",
+   "Energy": "Class B",
+   "Free fall": "Class C (90 falls)",
+   "Repairability": "Class C"
+  },
+  "Features": {
+   "Sensors": "Face ID, accelerometer, gyro, proximity, compass, barometer\nUltra Wideband (UWB) support (gen2 chip)\n\r\nEmergency SOS, Messages and Find My via satellite"
+  },
+  "Launch": {
+   "Announced": "2024, September 09",
+   "Status": "Available. Released 2024, September 20"
+  },
+  "Main Camera": {
+   "Features": "Dual-LED dual-tone flash, HDR (photo/panorama)",
+   "Triple": "48 MP, f/1.8, 24mm (wide), 1/1.28\", 1.22µm, dual pixel PDAF, sensor-shift OIS\n\r\n12 MP, f/2.8, 120mm (periscope telephoto), 1/3.06\", 1.12µm, dual pixel PDAF, 3D sensor‑shift OIS, 5x optical zoom\n\r\n48 MP, f/2.2, 13mm (ultrawide), 1/2.55\", 0.7µm, PDAF\n\r\nTOF 3D LiDAR scanner (depth)",
+   "Video": "4K@24/25/30/60/100/120fps, 1080p@25/30/60/120/240fps, 10-bit HDR, Dolby Vision HDR (up to 60fps), ProRes, 3D (spatial) video/audio, stereo sound rec."
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "256GB 8GB RAM, 512GB 8GB RAM, 1TB 8GB RAM\nNVMe"
+  },
+  "Misc": {
+   "Colors": "Black Titanium, White Titanium, Natural Titanium, Desert Titanium",
+   "Models": "A3296, A3084, A3295, A3297, iPhone17,2",
+   "Price": "$ 659.49 / £ 654.99 / € 797.19",
+   "SAR": "1.01 W/kg (head) 1.15 W/kg (body)",
+   "SAR EU": "1.22 W/kg (head) 1.45 W/kg (body)"
+  },
+  "Network": {
+   "2G bands": "GSM 850 / 900 / 1800 / 1900\nCDMA 800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100\nCDMA2000 1xEV-DO",
+   "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 30, 32, 34, 38, 39, 40, 41, 42, 48, 53, 66 - A3296\n1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 25, 26, 28, 29, 30, 32, 34, 38, 39, 40, 41, 42, 48, 53, 66, 71 - A3084\n1, 2, 3, 4, 5, 7, 8, 11, 12, 13, 14, 17, 18, 19, 20, 21, 25, 26, 28, 29, 30, 32, 34, 38, 39, 40, 41, 42, 48, 53, 66, 71 - A3295\n1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 30, 32, 34, 38, 39, 40, 41, 42, 48, 66 - A3297",
+   "5G bands": "1, 2, 3, 5, 7, 8, 12, 20, 25, 26, 28, 30, 38, 40, 41, 48, 53, 66, 70, 75, 76, 77, 78, 79 SA/NSA/Sub6 - A3296\n1, 2, 3, 5, 7, 8, 12, 14, 20, 25, 26, 28, 29, 30, 38, 40, 41, 48, 53, 66, 70, 71, 75, 76, 77, 78, 79, 258, 260, 261 SA/NSA/Sub6/mmWave - A3084\n1, 2, 3, 5, 7, 8, 12, 14, 20, 25, 26, 28, 29, 30, 38, 40, 41, 48, 53, 66, 70, 71, 75, 76, 77, 78, 79 SA/NSA/Sub6 - A3295\n1, 2, 3, 5, 7, 8, 12, 20, 25, 26, 28, 30, 38, 40, 41, 48, 66, 70, 75, 76, 77, 78, 79 SA/NSA/Sub6 - A3297",
+   "Speed": "HSPA, LTE, 5G, EV-DO Rev.A 3.1 Mbps",
+   "Technology": "GSM / CDMA / HSPA / EVDO / LTE / 5G"
+  },
+  "Our Tests": {
+   "Battery": "Active use score 17:18h",
+   "Display": "1796 nits max brightness (measured)",
+   "Loudspeaker": "-24.4 LUFS (Very good)",
+   "Performance": "AnTuTu: 1838828 (v10), 1740422 (v11)\n\r\nGeekBench: 8606 (v6)\n\r\n3DMark: 4731 (Wild Life Extreme)"
+  },
+  "Platform": {
+   "CPU": "Hexa-core (2x4.05 GHz + 4x2.42 GHz)",
+   "Chipset": "Apple A18 Pro (3 nm)",
+   "GPU": "Apple GPU (6-core graphics)",
+   "OS": "iOS 18, upgradable to iOS 27.2"
+  },
+  "Selfie camera": {
+   "Features": "HDR, Dolby Vision HDR, 3D (spatial) audio, stereo sound rec.",
+   "Single": "12 MP, f/1.9, 23mm (wide), 1/3.6\", 1.0µm, PDAF, OIS\n\r\nSL 3D, (depth/biometrics sensor)",
+   "Video": "4K@24/25/30/60fps, 1080p@25/30/60/120fps, gyro-EIS"
+  },
+  "Sound": {
+   "3.5mm jack": "No",
+   "Loudspeaker": "Yes, with stereo speakers"
+  }
+ },
+ "status": "Available. Released 2024, September 20",
+ "storage_options_gb": [
+  256,
+  512,
+  1024
+ ],
+ "url": "https://www.gsmarena.com/apple_iphone_16_pro_max-13123.php",
+ "versions": "Versions: A3296 (International); A3084 (USA); A3295 (Middle East, Canada, Mexico); A3297 (China, Hong Kong)",
+ "weight_g": 227
+}
