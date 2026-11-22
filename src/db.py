@@ -25,6 +25,8 @@ CATEGORY_VALUES = {"os": ["Android", "iOS", "HarmonyOS"]}
 # Итоговая оценка камер из каталога (0–100). Не в NUMERIC_COLS: пропуск не заменяется средним по базе —
 # «нет данных» остаётся пустым, а признак модели подставляет типичную оценку по цене и году (src/ml/features.py).
 CAMERA_SCORE = "camera_score"
+# месяц выхода «ГГГГ-ММ» из каталога (пусто — неизвестен); признак «новизна» — дробный год (features.release_year)
+RELEASE = "release"
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS phones (
@@ -33,7 +35,7 @@ CREATE TABLE IF NOT EXISTS phones (
     price_rub REAL, ram_gb REAL, rom_gb REAL, battery_mah REAL, screen_in REAL,
     refresh_hz REAL, weight_g REAL, camera_mp REAL, antutu_k REAL, charge_w REAL,
     has_5g INTEGER, nfc INTEGER, esim INTEGER, ir_port INTEGER DEFAULT 0,
-    active_h REAL, standby_d REAL, archived INTEGER DEFAULT 0, camera_score REAL,
+    active_h REAL, standby_d REAL, archived INTEGER DEFAULT 0, camera_score REAL, release TEXT,
     price_source TEXT DEFAULT 'seed', price_updated TEXT
 );
 CREATE TABLE IF NOT EXISTS survey_answers (
@@ -113,6 +115,8 @@ def clean_phone_frame(df: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
     # оценка камер: нечисло или вне 0–100 — «нет данных» (пусто), а не ошибка строки
     cam = pd.to_numeric(df[CAMERA_SCORE], errors="coerce") if CAMERA_SCORE in df.columns else np.nan
     df = df.assign(**{CAMERA_SCORE: pd.Series(cam, index=df.index).where(lambda s: s.between(0, 100))})
+    rel = df[RELEASE].astype(str).str.extract(r"^(\d{4}-\d{2})")[0] if RELEASE in df.columns else None
+    df = df.assign(**{RELEASE: rel})
     report = check_data_quality(df, NUMERIC_COLS, CATEGORY_VALUES)
     df = drop_invalid(df, numeric_cols=NUMERIC_COLS, category_values=CATEGORY_VALUES)
     df = handle_missing(df, "dropnan", columns=["brand", "model", "price_rub"])
@@ -126,8 +130,8 @@ def clean_phone_frame(df: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
 
 def upsert_phones(df: pd.DataFrame, source: str = "seed") -> int:
     df, _ = clean_phone_frame(df)
-    cols = ["brand", "model", "os"] + NUMERIC_COLS + ["active_h", "standby_d", CAMERA_SCORE]
-    rows = [tuple(None if c == CAMERA_SCORE and pd.isna(r[c]) else r[c] for c in cols)
+    cols = ["brand", "model", "os"] + NUMERIC_COLS + ["active_h", "standby_d", CAMERA_SCORE, RELEASE]
+    rows = [tuple(None if c in (CAMERA_SCORE, RELEASE) and pd.isna(r[c]) else r[c] for c in cols)
             + (r.get("price_source", source) or source, _now()) for _, r in df.iterrows()]
     placeholders = ",".join("?" * (len(cols) + 2))
     update = ",".join(f"{c}=excluded.{c}" for c in cols[1:] + ["price_source", "price_updated"])
@@ -198,7 +202,8 @@ def init_db() -> None:
         conn.executescript(SCHEMA)
         columns = {r["name"] for r in conn.execute("PRAGMA table_info(phones)")}
         for col, sql_type in (("ir_port", "INTEGER DEFAULT 0"), ("active_h", "REAL"), ("standby_d", "REAL"),
-                              ("archived", "INTEGER DEFAULT 0"), (CAMERA_SCORE, "REAL")):
+                              ("archived", "INTEGER DEFAULT 0"), (CAMERA_SCORE, "REAL"),
+                              (RELEASE, "TEXT")):
             if col not in columns:  # база от старой версии приложения
                 conn.execute(f"ALTER TABLE phones ADD COLUMN {col} {sql_type}")
                 conn.execute("DELETE FROM meta WHERE key='seed_hash'")  # пересчитать из датасета

@@ -11,7 +11,7 @@ from src.ml.classifier import RUGGED_NAME, PhonePipeline
 from src.ml.evaluation import ndcg_at_k
 from src.ml.features import camera_quality, effective_refresh, is_rugged
 from src.ml.labeling import IMPORTANCE_DEFAULTS, PRESETS
-from src.ml.recommender import MAX_SAME_BRAND_TOP5, recommend, score_phones
+from src.ml.recommender import DIVERSITY_MAX_LOSS, MAX_SAME_BRAND_TOP5, recommend, score_phones
 from src.preprocess import MinMaxScalerCustom
 
 
@@ -111,10 +111,17 @@ def test_top10_within_budget(pipe, preset):
 
 @pytest.mark.parametrize("preset", list(PRESETS))
 def test_diversity(pipe, preset):
-    t = recommend(pipe, answers(preset, budget_rub=40000))["table"]
+    a = answers(preset, budget_rub=40000)
+    t = recommend(pipe, a)["table"]
     brands = t["Телефон"].head(5).str.split().str[0]
     assert brands.value_counts().max() <= MAX_SAME_BRAND_TOP5
-    assert t["Кластер"].nunique() >= 3
+    if t["Кластер"].nunique() < 3:
+        # меньше трёх групп — только если лучшая модель новой группы уступала 8-му месту больше DIVERSITY_MAX_LOSS
+        s = score_phones(pipe, a)
+        groups = set(t["Кластер"])
+        other = [i for i in np.argsort(-s["score"], kind="stable")
+                 if s["feasible"][i] and pipe.cluster_names_[int(pipe.clusters_[i])] not in groups]
+        assert not other or s["score"][other[0]] < t["Оценка"].iloc[7] - DIVERSITY_MAX_LOSS + 0.01
 
 
 def test_hint_when_requirements_too_strict(pipe):

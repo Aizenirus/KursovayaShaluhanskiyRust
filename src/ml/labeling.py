@@ -5,7 +5,7 @@
 import numpy as np
 import pandas as pd
 
-from src.ml.features import PHONE_FEATURES, camera_quality, effective_refresh, is_rugged
+from src.ml.features import PHONE_FEATURES, camera_quality, effective_refresh, is_rugged, release_year
 
 CLASS_NAMES = {0: "Бюджетный", 1: "Средний", 2: "Флагман"}
 
@@ -86,7 +86,7 @@ def phone_labels(df: pd.DataFrame) -> np.ndarray:
     camera_rank = pd.Series(camera_quality(df)).rank(pct=True).to_numpy()
     score = (0.35 * rank("price_rub") + 0.25 * rank("antutu_k") + 0.10 * camera_rank
              + 0.10 * rank("ram_gb") + 0.10 * hz_score + 0.05 * rank("charge_w")
-             + 0.05 * rank("year"))
+             + 0.05 * pd.Series(release_year(df)).rank(pct=True).to_numpy())
     lo, hi = np.quantile(score, [0.40, 0.72])
     return np.digitize(score, [lo, hi]).astype(int)
 

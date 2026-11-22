@@ -16,6 +16,8 @@ pub const CLUSTER_BONUS: f64 = 0.4;
 pub const CLASS_BONUS: f64 = 1.5;
 pub const MAX_SAME_BRAND_TOP5: usize = 2;
 pub const MIN_GROUPS_TOP10: usize = 3;
+/// Модель другой группы ставится на 8–10 место, только если уступает не больше чем на 1 балл.
+pub const DIVERSITY_MAX_LOSS: f64 = 1.0;
 pub const DEAL_THRESHOLD: f64 = 0.15;
 pub const OVERPRICE_THRESHOLD: f64 = 0.20;
 const AFFINITY_T: f64 = 0.5;
@@ -332,24 +334,28 @@ fn order_desc(score: &[f64]) -> Vec<usize> {
     o
 }
 
-/// Разнообразие: ≤ 2 модели бренда в топ-5 и ≥ 3 группы в топ-10.
-fn diversify(m: &Model, order: &[usize], n: usize, limit_brands: bool) -> Vec<usize> {
+/// Разнообразие: ≤ 2 модели бренда в топ-5 и ≥ 3 группы в топ-10
+/// (если модель другой группы уступает не больше DIVERSITY_MAX_LOSS).
+fn diversify(m: &Model, order: &[usize], n: usize, limit_brands: bool, score: &[f64]) -> Vec<usize> {
     let mut chosen: Vec<usize> = Vec::with_capacity(n);
     let mut rest: Vec<usize> = order.to_vec();
     while !rest.is_empty() && chosen.len() < n {
         let groups: HashSet<usize> = chosen.iter().map(|&j| m.clusters[j]).collect();
-        let pick = rest.iter().position(|&i| {
-            if limit_brands
+        let need_group = (7..10).contains(&chosen.len()) && groups.len() < MIN_GROUPS_TOP10;
+        let brand_ok = |i: usize| {
+            !(limit_brands
                 && chosen.len() < 5
-                && chosen.iter().filter(|&&j| m.phones[j].brand == m.phones[i].brand).count() >= MAX_SAME_BRAND_TOP5
-            {
-                return false;
+                && chosen.iter().filter(|&&j| m.phones[j].brand == m.phones[i].brand).count() >= MAX_SAME_BRAND_TOP5)
+        };
+        // first — лучшая модель без учёта правила групп
+        let first = rest.iter().position(|&i| brand_ok(i));
+        let mut pick = rest.iter().position(|&i| brand_ok(i) && !(need_group && groups.contains(&m.clusters[i])));
+        if let (Some(p), Some(f)) = (pick, first) {
+            if p != f && score[rest[p]] < score[rest[f]] - DIVERSITY_MAX_LOSS {
+                pick = Some(f);
             }
-            !((7..10).contains(&chosen.len())
-                && groups.len() < MIN_GROUPS_TOP10
-                && groups.contains(&m.clusters[i]))
-        });
-        chosen.push(rest.remove(pick.unwrap_or(0)));
+        }
+        chosen.push(rest.remove(pick.or(first).unwrap_or(0)));
     }
     chosen
 }
@@ -658,7 +664,7 @@ pub fn recommend_ext(m: &Model, a: &Survey, top_n: usize, diverse: bool, pad: bo
     }
     let limit_brands = a.os_pref != 2.0; // iOS — это только Apple
     let mut picked =
-        if diverse { diversify(m, &ok, top_n, limit_brands) } else { ok.iter().copied().take(top_n).collect() };
+        if diverse { diversify(m, &ok, top_n, limit_brands, &s.score) } else { ok.iter().copied().take(top_n).collect() };
     if pad || picked.is_empty() {
         let need = top_n.saturating_sub(picked.len());
         picked.extend(bad.iter().take(need));

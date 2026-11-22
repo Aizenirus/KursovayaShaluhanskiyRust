@@ -55,6 +55,20 @@ CAMERA_MIN_KNOWN = 15
 CAMERA_MP_KNEE = 50
 
 
+def release_year(df: pd.DataFrame) -> np.ndarray:
+    """Новизна — дробный год выхода: «2025-12» → 2025,96, «2026-01» → 2026,04. По целому году модель декабря
+    отставала от январской на целый год. Месяц неизвестен (или расходится с годом больше чем на год) — середина года."""
+    year = df["year"].to_numpy(dtype=float)
+    out = year + 0.5
+    if "release" not in df.columns:
+        return out
+    rel = df["release"].astype(str).str.extract(r"^(\d{4})-(\d{2})")
+    ry, rm = pd.to_numeric(rel[0], errors="coerce").to_numpy(), pd.to_numeric(rel[1], errors="coerce").to_numpy()
+    ok = np.isfinite(ry) & np.isfinite(rm) & (rm >= 1) & (rm <= 12) & (np.abs(ry - year) <= 1)
+    out[ok] = ry[ok] + (rm[ok] - 0.5) / 12
+    return out
+
+
 def camera_reference(df: pd.DataFrame) -> np.ndarray | None:
     """Коэффициенты подстановки оценки камеры [b0, b_ln_цены, b_год] по моделям с известной оценкой."""
     if "camera_score" not in df.columns:
@@ -96,6 +110,7 @@ def phone_matrix(df: pd.DataFrame, camera_ref: np.ndarray | None = None) -> np.n
     data["is_ios"] = (data["os"] == "iOS").astype(float)
     data["refresh_hz"] = effective_refresh(data["refresh_hz"])
     data["camera_score"] = camera_quality(df, camera_ref)
+    data["year"] = release_year(df)
     for c in LOG_FEATURES:
         data[c] = np.log1p(data[c].astype(float))
     return data[PHONE_FEATURES].to_numpy(dtype=np.float64)
