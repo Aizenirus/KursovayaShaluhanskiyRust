@@ -14,6 +14,7 @@ import time
 from pathlib import Path
 
 import numpy as np
+import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
@@ -70,6 +71,9 @@ def export(pipe: PhonePipeline, fair: dict | None) -> dict:
         row = {c: (p[c].item() if hasattr(p[c], "item") else p[c]) for c in PHONE_COLS}
         row["price_source"] = str(row.get("price_source") or "")
         row["full_name"] = full_name(p["brand"], p["model"])
+        # оценка камер из каталога; null — данных нет (в признаке модели у такой модели подставленное значение)
+        cam = p.get("camera_score")
+        row["camera_score"] = None if cam is None or pd.isna(cam) else float(cam)
         plist.append(row)
     sc, mlp = pipe.model_.named_steps["sc"], pipe.model_.named_steps["clf"]
     t = pipe.metrics_["test"]

@@ -9,7 +9,7 @@ from src import db
 from src.ml.ahp import ahp_weights
 from src.ml.classifier import RUGGED_NAME, PhonePipeline
 from src.ml.evaluation import ndcg_at_k
-from src.ml.features import effective_refresh, is_rugged
+from src.ml.features import camera_quality, effective_refresh, is_rugged
 from src.ml.labeling import IMPORTANCE_DEFAULTS, PRESETS
 from src.ml.recommender import MAX_SAME_BRAND_TOP5, recommend, score_phones
 from src.preprocess import MinMaxScalerCustom
@@ -83,6 +83,24 @@ def test_taxi_top5_long_battery(pipe):
 def test_photo_top5_good_camera(pipe):
     t = recommend(pipe, answers("Фото и видео", budget_rub=40000), top_n=5)["table"]
     assert (t["Камера, МП"] >= 50).all()
+
+
+def test_camera_feature_is_score_not_megapixels(pipe):
+    """«Камера» — оценка камер из каталога: дописанные «200 МП» не меняют признак ни одной модели
+    (раньше 200-мегапиксельные модели без данных о камерах занимали верх выдачи в 30–50 тыс.)."""
+    ref = pipe.space_.camera_ref_
+    assert ref is not None, "в базе нет оценок камер — признак откатился на мегапиксели"
+    df = pipe.phones_.copy()
+    before = camera_quality(df, ref)
+    df["camera_mp"] = 200
+    assert np.allclose(camera_quality(df, ref), before)
+    # у модели без данных — типичная оценка для её цены и года: в пределах шкалы и не ниже у более дорогой
+    unknown = df["camera_score"].isna().to_numpy()
+    assert ((before[unknown] >= 0) & (before[unknown] <= 100)).all()
+    for year in np.unique(df.loc[unknown, "year"]):
+        same = unknown & (df["year"] == year).to_numpy()
+        by_price = before[same][np.argsort(df.loc[same, "price_rub"].to_numpy(), kind="stable")]
+        assert (np.diff(by_price) >= -1e-9).all()
 
 
 @pytest.mark.parametrize("preset", list(PRESETS))

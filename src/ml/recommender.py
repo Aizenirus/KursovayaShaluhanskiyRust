@@ -21,7 +21,7 @@ DEAL_THRESHOLD, OVERPRICE_THRESHOLD = 0.15, 0.20
 # Группы признаков для «похожих по …»
 SIMILAR_BY = {
     "all": ("всем параметрам", None),
-    "camera": ("камере", ["camera_mp", "rom_gb"]),
+    "camera": ("камере", ["camera_score", "rom_gb"]),
     "battery": ("автономности", ["battery_mah", "active_h", "standby_d", "charge_w"]),
     "performance": ("производительности", ["antutu_k", "ram_gb", "refresh_hz"]),
     "screen": ("экрану и размеру", ["screen_in", "refresh_hz", "weight_g"]),
@@ -38,8 +38,8 @@ def full_name(brand: str, model: str) -> str:
 
 def plain_pros(p: pd.Series, top_features: list[str]) -> list[str]:
     """Плюсы телефона простым языком — для карточек в простом режиме."""
+    cam = pd.to_numeric(p.get("camera_score"), errors="coerce")
     phrases = {
-        "camera_mp": f"камера {p['camera_mp']:.0f} МП",
         "active_h": f"≈{p['active_h']:.0f} ч активной работы",
         "standby_d": f"≈{p['standby_d']:.0f} дней в ожидании",
         "battery_mah": f"батарея {p['battery_mah']:.0f} мА·ч",
@@ -53,6 +53,8 @@ def plain_pros(p: pd.Series, top_features: list[str]) -> list[str]:
         "year": f"модель {p['year']:.0f} года",
         "esim": "есть eSIM", "ir_port": "есть ИК-порт (пульт)", "nfc": "есть NFC", "has_5g": "есть 5G",
     }
+    if pd.notna(cam):  # без данных о камерах в плюсы её не пишем: в признаке у такой модели подставленное значение
+        phrases["camera_score"] = f"камера: оценка {cam:.0f}/100"
     return [phrases[f] for f in top_features if f in phrases][:3] or ["сбалансированный вариант"]
 
 

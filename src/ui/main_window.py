@@ -29,7 +29,8 @@ CATALOG_COLUMNS = {
     "id": "id", "brand": "Бренд", "model": "Модель", "price_rub": "Цена, ₽", "os": "ОС", "year": "Год",
     "ram_gb": "ОЗУ, ГБ", "rom_gb": "Память, ГБ", "battery_mah": "Батарея, мА·ч", "active_h": "Активно, ч",
     "standby_d": "Ожидание, дн", "screen_in": "Экран, ″", "refresh_hz": "Гц", "weight_g": "Вес, г",
-    "camera_mp": "Камера, МП", "antutu_k": "AnTuTu, тыс.", "charge_w": "Зарядка, Вт", "has_5g": "5G",
+    "camera_mp": "Камера, МП", "camera_score": "Камера, оценка", "antutu_k": "AnTuTu, тыс.",
+    "charge_w": "Зарядка, Вт", "has_5g": "5G",
     "nfc": "NFC", "esim": "eSIM", "ir_port": "ИК", "price_source": "Источник цены",
 }
 API_KEYS = [("YANDEX_MARKET_API_KEY", "Яндекс Маркет: Api-Key"), ("YANDEX_MARKET_BUSINESS_ID", "Яндекс Маркет: ID кабинета"),

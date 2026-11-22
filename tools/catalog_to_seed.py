@@ -27,7 +27,7 @@ PHOTOS = ROOT / "data" / "phone_photos_seed.csv"
 TODAY = __import__("datetime").date.today().isoformat()
 COLUMNS = ["brand", "model", "os", "year", "price_rub", "ram_gb", "rom_gb", "battery_mah", "screen_in",
            "refresh_hz", "weight_g", "camera_mp", "antutu_k", "charge_w", "has_5g", "nfc", "esim", "ir_port",
-           "price_source"]
+           "price_source", "camera_score"]
 SRC_RU = {"telegram_polzaskidki": "Telegram (polzaskidki)", "telegram_ishopper": "Telegram (ishopper)",
           "project_seed": "прежняя база проекта", "ai_knowledge": "оценка нейросети", "price_model": "пересчёт от базовой"}
 
@@ -56,7 +56,8 @@ def main():
                v.price_rub, v.price_date, v.price_source_id, v.q AS price_q, v.ram_gb, v.rom_gb,
                p.battery_mah, p.screen_in, p.refresh_hz, p.weight_g, p.charge_w, p.has_5g, p.nfc, p.esim, p.ir_port,
                ch.antutu_k,
-               (SELECT c.mp FROM phone_cameras c WHERE c.phone_id = p.id AND c.role = 'main' LIMIT 1) AS camera_mp
+               (SELECT c.mp FROM phone_cameras c WHERE c.phone_id = p.id AND c.role = 'main' LIMIT 1) AS camera_mp,
+               (SELECT s.overall_score FROM camera_summary s WHERE s.phone_id = p.id) AS camera_score
         FROM phones p JOIN brands b ON b.id = p.brand_id
         JOIN variants v ON v.phone_id = p.id AND v.is_base = 1
         LEFT JOIN chipsets ch ON ch.id = p.chipset_id
@@ -78,6 +79,8 @@ def main():
                     "weight_g": r["weight_g"], "camera_mp": r["camera_mp"], "antutu_k": antutu if antutu else "",
                     "charge_w": r["charge_w"], "has_5g": r["has_5g"], "nfc": r["nfc"], "esim": r["esim"],
                     "ir_port": r["ir_port"], "price_source": f"{note} ({'проверено' if r['price_q'] == 'verified' else 'оценка'})",
+                    # итоговая оценка камер (0–100); пусто — данных о камерах нет, подставлять здесь нечего
+                    "camera_score": "" if r["camera_score"] is None else r["camera_score"],
                     "_pid": r["id"], "_vid": r["vid"], "_date": r["price_date"]})
     with SEED.open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=COLUMNS, extrasaction="ignore", lineterminator="\n")

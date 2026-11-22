@@ -450,7 +450,8 @@ fn plain_pros(p: &Phone, top: &[&str], ram: f64, rom: f64) -> Vec<String> {
         .iter()
         .filter_map(|f| {
             Some(match *f {
-                "camera_mp" => format!("камера {:.0} МП", p.camera_mp),
+                // без данных о камерах в плюсы её не пишем: в признаке у такой модели подставленное значение
+                "camera_score" => format!("камера: оценка {:.0}/100", p.camera_score?),
                 "active_h" => format!("≈{:.0} ч активной работы", p.active_h),
                 "standby_d" => format!("≈{:.0} дней в ожидании", p.standby_d),
                 "battery_mah" => format!("батарея {:.0} мА·ч", p.battery_mah),
