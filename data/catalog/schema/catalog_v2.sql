@@ -36,7 +36,18 @@ CREATE TABLE chipsets (
     geekbench_mc INTEGER,
     year         INTEGER,
     q            TEXT NOT NULL,
-    src          TEXT                 -- JSON-массив id источников
+    src          TEXT,                -- JSON-массив id источников
+    -- описание (Wikipedia) и замеры (Notebookcheck); источник каждого поля — fields (JSON)
+    model_number TEXT,                -- SM8850-AC, MT6993
+    process_node TEXT,                -- TSMC N3P
+    cpu_config   TEXT,                -- 2× 4.61 GHz Prime + 6× 3.63 GHz Performance
+    cpu_cores    INTEGER,
+    cpu_max_mhz  INTEGER,
+    gpu          TEXT,                -- Adreno 840
+    gpu_mhz      INTEGER,
+    gpu_gflops   REAL,                -- теоретическая мощность FP32
+    gpu_snl      INTEGER,             -- шкала графики в единицах 3DMark Steel Nomad Light
+    fields       TEXT                 -- JSON {поле: источник}
 );
 
 CREATE TABLE phones (

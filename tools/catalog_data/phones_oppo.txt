@@ -34,7 +34,7 @@ OPPO A60 ; 2024-05 ; sd680 ; 6.67 90 IPS 720 ; 5000 45 0 ; 186 7.68 IP54 ; nfc j
 OPPO A78 ; 2023-07 disc ; sd680 ; 6.43 90 AMOLED 1000 ; 5000 67 0 ; 180 7.93 - ; nfc jack sd u2 ; 8/256* ; M50/1.8/-:42 D2/2.4/- F8/2.0/-:32 ; none dz10 ; -
 OPPO A80 ; 2024-07 ; d6300 ; 6.67 120 IPS 1000 ; 5000 45 0 ; 186 7.68 IP54 ; 5g nfc jack sd u3 ; 8/256* ; M50/1.8/-:46 D2/2.4/- F8/2.0/-:32 ; none dz10 ; -
 OPPO A3x ; 2024-08 ; d6300 ; 6.67 90 IPS 1000 ; 5100 45 0 ; 186 7.68 IP54 ; 5g jack sd u2 ; 4/128* ; M8/2.0/-:24 F5/2.2/-:22 ; none dz4 ; q:bloatware/2
-OPPO A5 Pro ; 2025-04 ; - ; 6.67 120 IPS 1000 ; 5800 45 0 ; 195 7.75 IP69 ; nfc jack sd u3 ; 8/256* ; M50/1.8/-:44 D2/2.4/- F8/2.0/-:32 ; none dz10 ; q:excellent_battery/1 a:OPPO A5 Pro 4G
+OPPO A5 Pro ; 2025-04 ; sd6s4gg1 ; 6.67 120 IPS 1000 ; 5800 45 0 ; 195 7.75 IP69 ; nfc jack sd u3 ; 8/256* ; M50/1.8/-:44 D2/2.4/- F8/2.0/-:32 ; none dz10 ; q:excellent_battery/1 a:OPPO A5 Pro 4G p:manufacturer:oppo.com/en/smartphones/series-a/a5-pro/specs/
 OPPO K13 Turbo Pro ; 2025-07 cn ; sd8sg4 ; 6.8 144 AMOLED 1600 ; 7000 80 0 ; 210 8.3 IP69 ; 5g nfc ir ; 12/256* 16/512 ; M50/1.8/-/O/pd:62 D2/2.4/- F16/2.4/-:46 ; none dz10 ; q:cool_running/2,bypass_charging/1 n:cool_running=Встроенный вентилятор охлаждения держит частоты в играх. s:active_cooling
 OPPO Reno10 Pro+ ; 2023-07 disc ; sd8pg1 ; 6.74 120 AMOLED 1100 ; 4700 100 0 ; 194 8.28 - ; 5g nfc u3 ; 12/256* ; M50/1.8/-/O/pd/@imx890:66 U8/2.2/-/ff:40 P64/2.5/-/O/x3:62 F32/2.4/-:56 ; tele dz120 ; -
 OPPO Reno13 F ; 2025-01 ; hg100 ; 6.67 120 AMOLED 1200 ; 5800 45 0 ; 192 7.76 IP69 ; nfc jack sd u3 ; 8/256*r24990 ; M50/1.8/-/O:56 U8/2.2/-/ff:38 C2/2.4/-:18 F32/2.4/-:48 ; ded dz10 ; a:OPPO Reno13 F 4G

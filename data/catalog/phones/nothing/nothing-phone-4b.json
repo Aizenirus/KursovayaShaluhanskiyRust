@@ -11,7 +11,7 @@
   "availability_ru": "parallel_import",
   "form_factor": "bar",
   "in_ml": true,
-  "chipset": null,
+  "chipset": "snapdragon-6-gen-4",
   "specs": {
     "screen_in": 6.77,
     "cover_screen_in": null,
@@ -33,7 +33,8 @@
     "update_years": null,
     "_q": "estimated",
     "_src": [
-      "project_seed"
+      "project_seed",
+      "notebookcheck:notebookcheck.net/Nothing-Phone-4b-launches-with-a-120Hz-AMOLED-display-Snapdragon-processor-and-up-to-a-6-000mAh-battery.1336537.0.html"
     ]
   },
   "variants": [

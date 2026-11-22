@@ -14,7 +14,7 @@
   "availability_ru": "parallel_import",
   "form_factor": "bar",
   "in_ml": true,
-  "chipset": null,
+  "chipset": "snapdragon-8-gen-5",
   "specs": {
     "screen_in": 6.82,
     "cover_screen_in": null,
@@ -36,7 +36,8 @@
     "update_years": null,
     "_q": "estimated",
     "_src": [
-      "project_seed"
+      "project_seed",
+      "notebookcheck:notebookcheck.net/Lenovo-revives-its-Legion-gaming-smartphone-series-with-the-Y70-2026.1300449.0.html"
     ]
   },
   "variants": [

@@ -231,7 +231,9 @@ NOT_REAL_SRC = {"project_seed", "random"}
 REF_FIELDS = {  # обязательные / допустимые поля справочников (refs.schema.json)
     "brands": ({"slug", "name"}, {"slug", "name", "parent", "country"}),
     "chipsets": ({"slug", "name", "vendor", "antutu_k", "_q", "_src"},
-                 {"slug", "name", "vendor", "process_nm", "antutu_k", "geekbench_sc", "geekbench_mc", "year", "_q", "_src"}),
+                 {"slug", "name", "vendor", "process_nm", "antutu_k", "geekbench_sc", "geekbench_mc", "year", "_q", "_src",
+                  "model_number", "process_node", "cpu_config", "cpu_cores", "cpu_max_mhz", "gpu", "gpu_mhz", "gpu_gflops",
+                  "gpu_snl", "_fields"}),
     "sensors": ({"slug", "name", "vendor", "mp", "size_inch", "_q", "_src"},
                 {"slug", "name", "vendor", "mp", "size_inch", "diag_mm", "pixel_um", "tech", "_q", "_src"}),
 }
@@ -420,9 +422,12 @@ def build(files, refs_raw, rep: Report) -> dict:
         brand_id[b["slug"]] = k
     chip_id = {}
     for k, c in enumerate(refs_raw["chipsets"], start=1):
-        conn.execute("INSERT INTO chipsets VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+        conn.execute("INSERT INTO chipsets VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
                      (k, c["slug"], c["name"], c["vendor"], c.get("process_nm"), c.get("antutu_k"),
-                      c.get("geekbench_sc"), c.get("geekbench_mc"), c.get("year"), c["_q"], J(c.get("_src"))))
+                      c.get("geekbench_sc"), c.get("geekbench_mc"), c.get("year"), c["_q"], J(c.get("_src")),
+                      c.get("model_number"), c.get("process_node"), c.get("cpu_config"), c.get("cpu_cores"),
+                      c.get("cpu_max_mhz"), c.get("gpu"), c.get("gpu_mhz"), c.get("gpu_gflops"), c.get("gpu_snl"),
+                      J(c.get("_fields")) if c.get("_fields") else None))
         chip_id[c["slug"]] = k
     sensor_id, sensor_area = {}, {}
     for k, s in enumerate(refs_raw["sensors"], start=1):

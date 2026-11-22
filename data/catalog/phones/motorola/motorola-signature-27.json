@@ -11,7 +11,7 @@
   "availability_ru": "parallel_import",
   "form_factor": "bar",
   "in_ml": false,
-  "chipset": "snapdragon-8-elite",
+  "chipset": "snapdragon-8-elite-extreme-gen-6",
   "specs": {
     "screen_in": 6.78,
     "cover_screen_in": null,

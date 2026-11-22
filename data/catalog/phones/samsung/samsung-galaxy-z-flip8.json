@@ -11,7 +11,7 @@
   "availability_ru": "parallel_import",
   "form_factor": "flip",
   "in_ml": true,
-  "chipset": null,
+  "chipset": "exynos-2600",
   "specs": {
     "screen_in": 6.9,
     "cover_screen_in": 4.1,
@@ -34,7 +34,9 @@
     "_q": "verified",
     "_src": [
       "wikipedia:Samsung_Galaxy_Z_Flip_8",
-      "project_seed"
+      "project_seed",
+      "notebookcheck:notebookcheck.net/Samsung-Galaxy-Z-Flip8-Reviews-and-Specs.1352353.0.html",
+      "manufacturer:samsung.com/ph/mobile/mobile-phone-buying-guide/galaxy-z-flip8-features-specs/"
     ]
   },
   "variants": [

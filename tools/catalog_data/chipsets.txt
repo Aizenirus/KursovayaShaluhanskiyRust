@@ -153,3 +153,20 @@ a20p    | Apple A20 Pro | Apple | 2 | - | - | - | 2026
 tg6     | Google Tensor G6 | Google | 2 | - | - | - | 2026
 e1680   | Exynos 1680 | Samsung | 4 | - | - | - | 2026
 d8500   | Dimensity 8500-Ultra | MediaTek | 4 | - | - | - | 2026
+# Добавлены 2026-11-22: чипы моделей, у которых процессор прочитан со страницы производителя (поле p: строки модели).
+# Замеры и описание — из chipsets_bench.json (Notebookcheck + Wikipedia); AnTuTu не оценивается («-»).
+sd8xg6  | Snapdragon 8 Elite Extreme Gen 6 | Qualcomm | 2 | - | - | - | 2026
+sd6g5   | Snapdragon 6 Gen 5 | Qualcomm | 4 | - | - | - | 2026
+sd6sg4  | Snapdragon 6s Gen 4 | Qualcomm | 4 | - | - | - | 2025
+sd6s4gg2 | Snapdragon 6s 4G Gen 2 | Qualcomm | 6 | - | - | - | 2025
+sd4g4   | Snapdragon 4 Gen 4 | Qualcomm | 4 | - | - | - | 2025
+d9600p  | Dimensity 9600 Pro | MediaTek | 2 | - | - | - | 2026
+d9600m  | Dimensity 9600M | MediaTek | 3 | - | - | - | 2026
+d9500s  | Dimensity 9500s | MediaTek | 3 | - | - | - | 2026
+d9500mo | Dimensity 9500 Monster | MediaTek | 3 | - | - | - | 2026
+d8550s  | Dimensity 8550 SUPER | MediaTek | 4 | - | - | - | 2026
+d8500x  | Dimensity 8500 Extreme | MediaTek | 4 | - | - | - | 2026
+d7400u  | Dimensity 7400-Ultra | MediaTek | 4 | - | - | - | 2025
+d7100e  | Dimensity 7100 Elite | MediaTek | 6 | - | - | - | 2025
+d6400t  | Dimensity 6400 Turbo | MediaTek | 6 | - | - | - | 2025
+sd6s4gg1 | Snapdragon 6s 4G Gen 1 | Qualcomm | 11 | - | - | - | 2025

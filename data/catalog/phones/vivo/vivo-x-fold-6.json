@@ -11,7 +11,7 @@
   "availability_ru": "official",
   "form_factor": "book_fold",
   "in_ml": true,
-  "chipset": null,
+  "chipset": "dimensity-9500",
   "specs": {
     "screen_in": 8.02,
     "cover_screen_in": 6.51,
@@ -34,7 +34,8 @@
     "_q": "estimated",
     "_src": [
       "gsmarena:vivo_x_fold6_arrives_with_200mp_main_cam_and_7000mah_battery-news-73471",
-      "mobiles91:91mobiles.com/hub/vivo-x-fold6-launched-globally-specifications"
+      "mobiles91:91mobiles.com/hub/vivo-x-fold6-launched-globally-specifications",
+      "notebookcheck:notebookcheck.org/Vivo-X-Fold6-analisis-y-especificaciones-tecnicas.1335611.0.html"
     ]
   },
   "variants": [

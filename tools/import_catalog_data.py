@@ -25,6 +25,7 @@
                    @сенсор, x3 (кратность), v4K60 (видео), mf5 (мин. фокус, см), :88 — обработка 0–100
   9 фишки камеры   uw|ded|tele|none dz100 ll2 mf4
  10 прочее         q:code/2,code/1  s:stylus,compact  a:Псевдоним|Ещё  n:code=текст заметки
+                   w:источники полей, c:источник модулей камер, p:страница, где назван процессор (→ specs._src)
 """
 from __future__ import annotations
 
@@ -145,15 +146,42 @@ def load_table(name: str) -> list[list[str]]:
     return rows
 
 
+BENCH_FIELDS = ("model_number", "process_nm", "process_node", "cpu_config", "cpu_cores", "cpu_max_mhz", "gpu", "gpu_mhz",
+                "gpu_gflops", "gpu_snl", "geekbench_sc", "geekbench_mc")
+
+
 def chipsets() -> tuple[list[dict], dict[str, str]]:
+    """chipsets.txt (сведения нейросети) + chipsets_bench.json (Wikipedia и Notebookcheck, tools/build_chipsets.py).
+
+    Значения из источников заменяют оценки нейросети; источник каждого поля — в `_fields`. `_q: verified`, если
+    Geekbench 6 измерен Notebookcheck именно для этого чипа (не взят у базового); AnTuTu остаётся оценкой нейросети."""
+    bench_path = ROOT / "tools" / "catalog_data" / "chipsets_bench.json"
+    bench = json.loads(bench_path.read_text(encoding="utf-8"))["chips"] if bench_path.exists() else {}
     out, key2slug = [], {}
     for r in load_table("chipsets.txt"):
         key, name, vendor, nm, ant, sc, mc, year = (r + ["-"] * 8)[:8]
         slug = slugify(name)
         key2slug[key] = slug
-        out.append({"slug": slug, "name": name, "vendor": vendor, "process_nm": num(nm), "antutu_k": num(ant),
-                    "geekbench_sc": num(sc), "geekbench_mc": num(mc), "year": num(year), "_q": "estimated",
-                    "_src": [f"{AI}:antutu-v10", f"{AI}:geekbench-6"] if num(sc) else [f"{AI}:antutu-v10"]})
+        c = {"slug": slug, "name": name, "vendor": vendor, "process_nm": num(nm), "antutu_k": num(ant),
+             "geekbench_sc": num(sc), "geekbench_mc": num(mc), "year": num(year), "_q": "estimated",
+             "_src": ([f"{AI}:antutu-v10"] if num(ant) else []) + ([f"{AI}:geekbench-6"] if num(sc) else [])}
+        b = bench.get(key)
+        if b:
+            fields = {"antutu_k": f"{AI}:antutu-v10"} if c["antutu_k"] is not None else {}
+            for f in BENCH_FIELDS:
+                if b.get(f) is not None:
+                    c[f] = b[f]
+                    fields[f] = b["_fields"][f]
+            if "geekbench_sc" not in fields and c["geekbench_sc"] is not None:
+                fields["geekbench_sc"] = fields["geekbench_mc"] = f"{AI}:geekbench-6"
+            if "process_nm" not in fields and c["process_nm"] is not None:
+                fields["process_nm"] = AI
+            c["_fields"] = fields
+            used_ai = sorted({v for v in fields.values() if v.startswith(AI)})
+            c["_src"] = b["_src"] + used_ai
+            gb = fields.get("geekbench_sc", "")
+            c["_q"] = "verified" if gb.startswith("notebookcheck:") and "variant-of" not in gb else "estimated"
+        out.append(c)
     return out, key2slug
 
 
@@ -378,7 +406,8 @@ def parse_line(brand: str, line: str, sensor_keys: dict, chip_keys: dict, seed: 
     quirks, special, aliases, notes = [], [], [], {}
     extra = f[10]
     web, cam_web = [], []
-    for part in re.findall(r"(q|s|a|n|w|c):((?:[^ ]| (?![qsanwc]:))+)", extra):
+    chip_web = []
+    for part in re.findall(r"(q|s|a|n|w|c|p):((?:[^ ]| (?![qsanwcp]:))+)", extra):
         k, v = part
         if k == "q":
             for item in v.split(","):
@@ -393,6 +422,8 @@ def parse_line(brand: str, line: str, sensor_keys: dict, chip_keys: dict, seed: 
             notes[code.strip()] = text.strip()
         elif k == "w":
             web += [x.strip() for x in v.split(",") if x.strip()]
+        elif k == "p":  # страница, на которой прочитано название процессора (чип — часть блока specs)
+            chip_web += [x.strip() for x in v.split(",") if x.strip()]
         elif k == "c":  # источник характеристик модулей камер (страница прочитана), отдельно от остальных полей
             cam_web += [x.strip() for x in v.split(",") if x.strip()]
     if "seed" in opts:  # модель вышла после даты знаний нейросети: только поля старой базы и найденное в сети
@@ -417,6 +448,8 @@ def parse_line(brand: str, line: str, sensor_keys: dict, chip_keys: dict, seed: 
             ai = c["processing_score"] is not None and AI in (c["_src"] or [])
             c["_src"] = list(cam_web) + ([AI] if ai else [])
             c["_q"] = "estimated" if ai else "verified"
+    if chip_web:
+        specs["_src"] = list(specs["_src"]) + [u for u in chip_web if u not in specs["_src"]]
     if form in ("book_fold", "flip", "trifold", "rugged") and form not in special:
         special.insert(0, form)
     if form == "bar" and screen <= 6.1 and "compact" not in special:

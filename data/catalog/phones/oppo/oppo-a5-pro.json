@@ -13,7 +13,7 @@
   "availability_ru": "official",
   "form_factor": "bar",
   "in_ml": true,
-  "chipset": null,
+  "chipset": "snapdragon-6s-4g-gen-1",
   "specs": {
     "screen_in": 6.67,
     "cover_screen_in": null,
@@ -35,7 +35,8 @@
     "update_years": 3,
     "_q": "estimated",
     "_src": [
-      "ai_knowledge"
+      "ai_knowledge",
+      "manufacturer:oppo.com/en/smartphones/series-a/a5-pro/specs/"
     ]
   },
   "variants": [

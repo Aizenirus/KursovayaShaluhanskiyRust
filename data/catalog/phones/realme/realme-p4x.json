@@ -11,7 +11,7 @@
   "availability_ru": "official",
   "form_factor": "bar",
   "in_ml": true,
-  "chipset": null,
+  "chipset": "dimensity-7400-ultra",
   "specs": {
     "screen_in": 6.72,
     "cover_screen_in": null,
@@ -33,7 +33,8 @@
     "update_years": null,
     "_q": "estimated",
     "_src": [
-      "project_seed"
+      "project_seed",
+      "manufacturer:realme.com/in/realme-p4x-5g/specs"
     ]
   },
   "variants": [

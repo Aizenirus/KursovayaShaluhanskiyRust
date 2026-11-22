@@ -11,7 +11,7 @@
   "availability_ru": "parallel_import",
   "form_factor": "bar",
   "in_ml": true,
-  "chipset": null,
+  "chipset": "snapdragon-8-elite-extreme-gen-6",
   "specs": {
     "screen_in": 6.78,
     "cover_screen_in": null,
@@ -33,7 +33,8 @@
     "update_years": null,
     "_q": "estimated",
     "_src": [
-      "project_seed"
+      "project_seed",
+      "manufacturer:oneplus.com/cn/16/specs"
     ]
   },
   "variants": [
