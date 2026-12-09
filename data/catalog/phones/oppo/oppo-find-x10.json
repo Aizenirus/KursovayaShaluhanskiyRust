@@ -1,0 +1,155 @@
+{
+  "slug": "oppo-find-x10",
+  "brand": "oppo",
+  "name": "Find X10",
+  "full_name": "OPPO Find X10",
+  "aliases": [],
+  "os": "Android",
+  "release_date": null,
+  "year": 2026,
+  "status": "on_sale",
+  "availability_ru": "official",
+  "form_factor": "bar",
+  "in_ml": true,
+  "chipset": "dimensity-9600m",
+  "specs": {
+    "screen_in": 6.59,
+    "cover_screen_in": null,
+    "refresh_hz": 144,
+    "display_type": null,
+    "peak_nits": null,
+    "battery_mah": 8000,
+    "charge_w": 80,
+    "wireless_w": null,
+    "weight_g": 205,
+    "thickness_mm": null,
+    "ip_rating": null,
+    "has_5g": true,
+    "nfc": true,
+    "esim": true,
+    "ir_port": true,
+    "jack35": false,
+    "sd_card": false,
+    "update_years": null,
+    "_q": "estimated",
+    "_src": [
+      "project_seed",
+      "manufacturer:oppo.com/en/smartphones/series-find-x/find-x10/specs/"
+    ]
+  },
+  "variants": [
+    {
+      "ram_gb": 12,
+      "rom_gb": 256,
+      "price_rub": 69400,
+      "price_date": "2026-11-21",
+      "price_src": "telegram_polzaskidki",
+      "msrp_usd": null,
+      "is_base": true,
+      "_q": "verified",
+      "_src": [
+        "telegram_ishopper:t.me/ishopper/8892"
+      ]
+    }
+  ],
+  "cameras": [
+    {
+      "role": "main",
+      "position": 0,
+      "sensor": null,
+      "mp": 200,
+      "aperture": 1.6,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": true,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:oppo.com/en/smartphones/series-find-x/find-x10/specs/"
+      ]
+    },
+    {
+      "role": "ultrawide",
+      "position": 0,
+      "sensor": null,
+      "mp": 50,
+      "aperture": 2,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:oppo.com/en/smartphones/series-find-x/find-x10/specs/"
+      ]
+    },
+    {
+      "role": "tele",
+      "position": 0,
+      "sensor": null,
+      "mp": 200,
+      "aperture": 2.6,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": true,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:oppo.com/en/smartphones/series-find-x/find-x10/specs/"
+      ]
+    },
+    {
+      "role": "front",
+      "position": 0,
+      "sensor": null,
+      "mp": 50,
+      "aperture": 2,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:oppo.com/en/smartphones/series-find-x/find-x10/specs/"
+      ]
+    }
+  ],
+  "camera_features": {
+    "macro_mode": "none",
+    "macro_min_focus_cm": null,
+    "lossless_zoom_x": null,
+    "max_digital_zoom_x": null,
+    "dxomark": null,
+    "_q": "unknown",
+    "_src": []
+  },
+  "quirks": [],
+  "quirks_checked": false,
+  "special": [],
+  "photos": [],
+  "_meta": {
+    "created": "2026-11-21",
+    "updated": "2026-11-21",
+    "filled_by": "Claude Opus 5.5 (сведения до 2026-06) + tools/import_catalog_data.py"
+  }
+}

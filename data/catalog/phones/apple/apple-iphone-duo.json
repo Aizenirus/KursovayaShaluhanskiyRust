@@ -1,0 +1,268 @@
+{
+  "slug": "apple-iphone-duo",
+  "brand": "apple",
+  "name": "iPhone Duo",
+  "full_name": "Apple iPhone Duo",
+  "aliases": [],
+  "os": "iOS",
+  "release_date": "2026-10-23",
+  "year": 2026,
+  "status": "on_sale",
+  "availability_ru": "parallel_import",
+  "form_factor": "book_fold",
+  "in_ml": false,
+  "chipset": "apple-a20-pro",
+  "specs": {
+    "screen_in": 7.6,
+    "cover_screen_in": 5.4,
+    "refresh_hz": 120,
+    "display_type": "LTPO OLED",
+    "peak_nits": 3000,
+    "battery_mah": 4883,
+    "charge_w": 60,
+    "wireless_w": 25,
+    "weight_g": 254,
+    "thickness_mm": 5.2,
+    "ip_rating": "IP68",
+    "has_5g": true,
+    "nfc": true,
+    "esim": true,
+    "ir_port": false,
+    "jack35": false,
+    "sd_card": false,
+    "update_years": null,
+    "_q": "verified",
+    "_src": [
+      "wikipedia:IPhone_Duo",
+      "manufacturer:apple.com/iphone-duo/specs"
+    ]
+  },
+  "variants": [
+    {
+      "ram_gb": 12,
+      "rom_gb": 256,
+      "price_rub": null,
+      "price_date": null,
+      "price_src": null,
+      "msrp_usd": 1999,
+      "is_base": true,
+      "_q": "unknown",
+      "_src": [
+        "ai_knowledge"
+      ]
+    },
+    {
+      "ram_gb": 12,
+      "rom_gb": 512,
+      "price_rub": null,
+      "price_date": null,
+      "price_src": null,
+      "msrp_usd": 2199,
+      "is_base": false,
+      "_q": "unknown",
+      "_src": [
+        "ai_knowledge"
+      ]
+    },
+    {
+      "ram_gb": 12,
+      "rom_gb": 1024,
+      "price_rub": null,
+      "price_date": null,
+      "price_src": null,
+      "msrp_usd": 2599,
+      "is_base": false,
+      "_q": "unknown",
+      "_src": [
+        "ai_knowledge"
+      ]
+    },
+    {
+      "ram_gb": 12,
+      "rom_gb": 2048,
+      "price_rub": null,
+      "price_date": null,
+      "price_src": null,
+      "msrp_usd": 3199,
+      "is_base": false,
+      "_q": "unknown",
+      "_src": [
+        "ai_knowledge"
+      ]
+    }
+  ],
+  "cameras": [
+    {
+      "role": "main",
+      "position": 0,
+      "sensor": null,
+      "mp": 48,
+      "aperture": 1.6,
+      "focal_mm": 26,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": true,
+      "af": "dual_pixel",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:apple.com/iphone-duo/specs",
+        "wikipedia:IPhone_Duo"
+      ]
+    },
+    {
+      "role": "ultrawide",
+      "position": 0,
+      "sensor": null,
+      "mp": 48,
+      "aperture": 2.2,
+      "focal_mm": 13,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:apple.com/iphone-duo/specs",
+        "wikipedia:IPhone_Duo"
+      ]
+    },
+    {
+      "role": "front",
+      "position": 0,
+      "sensor": null,
+      "mp": 12,
+      "aperture": 2.2,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "fixed",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:apple.com/iphone-duo/specs",
+        "wikipedia:IPhone_Duo"
+      ]
+    }
+  ],
+  "camera_features": {
+    "macro_mode": "ultrawide_af",
+    "macro_min_focus_cm": null,
+    "lossless_zoom_x": 2,
+    "max_digital_zoom_x": 10,
+    "dxomark": null,
+    "_q": "verified",
+    "_src": [
+      "manufacturer:apple.com/iphone-duo/specs",
+      "wikipedia:IPhone_Duo"
+    ]
+  },
+  "quirks": [
+    {
+      "code": "ai_limited_ru",
+      "severity": 2,
+      "note_ru": "Русского языка нет среди языков Apple Intelligence на странице поддержки Apple: в РФ функции недоступны без смены языка и региона.",
+      "evidence": [
+        "https://support.apple.com/en-us/121115"
+      ],
+      "_q": "verified"
+    }
+  ],
+  "quirks_checked": false,
+  "special": [
+    {
+      "code": "book_fold",
+      "note_ru": "Первый складной iPhone: внутренний экран 7,6″ и внешний 5,4″, поддержка Apple Pencil.",
+      "_q": "estimated"
+    },
+    {
+      "code": "satellite",
+      "note_ru": "Спутниковая связь (сообщения/вызовы); в РФ не работает.",
+      "_q": "estimated"
+    }
+  ],
+  "photos": [
+    {
+      "author": "Kyu3a",
+      "color_ru": null,
+      "height": 1280,
+      "kind": "back",
+      "license": "CC BY-SA 4.0",
+      "origin": "wikimedia",
+      "source_page": "https://commons.wikimedia.org/wiki/File:IPhone_Duo_Back_Camera.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/IPhone_Duo_Back_Camera.jpg/960px-IPhone_Duo_Back_Camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960
+    },
+    {
+      "author": "Kyu3a",
+      "color_ru": null,
+      "height": 1280,
+      "kind": "back",
+      "license": "CC BY-SA 4.0",
+      "origin": "wikimedia",
+      "source_page": "https://commons.wikimedia.org/wiki/File:IPhone_Duo_Camera_App_(Closed).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/IPhone_Duo_Camera_App_%28Closed%29.jpg/960px-IPhone_Duo_Camera_App_%28Closed%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960
+    },
+    {
+      "author": "茅野ふたば",
+      "color_ru": null,
+      "height": 720,
+      "kind": "back",
+      "license": "CC BY-SA 4.0",
+      "origin": "wikimedia",
+      "source_page": "https://commons.wikimedia.org/wiki/File:IPhone_Duo_closed_rear.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/IPhone_Duo_closed_rear.jpg/960px-IPhone_Duo_closed_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960
+    },
+    {
+      "author": "SimonWaldherr",
+      "color_ru": null,
+      "height": 960,
+      "kind": "open",
+      "license": "CC BY 4.0",
+      "origin": "wikimedia",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Half_open_iPhone_Duo_and_MacBook_Pro.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Half_open_iPhone_Duo_and_MacBook_Pro.jpg/960px-Half_open_iPhone_Duo_and_MacBook_Pro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960
+    },
+    {
+      "author": "Kyu3a",
+      "color_ru": null,
+      "height": 1280,
+      "kind": "lifestyle",
+      "license": "CC BY-SA 4.0",
+      "origin": "wikimedia",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Fold_of_iPhone_Duo.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Fold_of_iPhone_Duo.jpg/960px-Fold_of_iPhone_Duo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960
+    },
+    {
+      "author": "Kyu3a",
+      "color_ru": null,
+      "height": 720,
+      "kind": "lifestyle",
+      "license": "CC BY-SA 4.0",
+      "origin": "wikimedia",
+      "source_page": "https://commons.wikimedia.org/wiki/File:IPhone_Duo_Apple_Maps_and_Safari.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/IPhone_Duo_Apple_Maps_and_Safari.jpg/960px-IPhone_Duo_Apple_Maps_and_Safari.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960
+    }
+  ],
+  "_meta": {
+    "created": "2026-11-21",
+    "updated": "2026-11-21",
+    "filled_by": "Claude Opus 5.5 (сведения до 2026-06) + tools/import_catalog_data.py"
+  }
+}

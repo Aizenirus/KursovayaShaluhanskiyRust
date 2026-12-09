@@ -5,7 +5,7 @@
 import numpy as np
 import pandas as pd
 
-from src.ml.features import PHONE_FEATURES, effective_refresh, is_rugged
+from src.ml.features import PHONE_FEATURES, camera_quality, effective_refresh, is_rugged, release_year
 
 CLASS_NAMES = {0: "Бюджетный", 1: "Средний", 2: "Флагман"}
 
@@ -21,7 +21,8 @@ IMPORTANCE_TITLES = {
 }
 # подсказки к ползункам (показываются при наведении)
 IMPORTANCE_HINTS = {
-    "imp_camera": "Мегапиксели основной камеры. При сценарии «Фото и видео» вес камеры выше.",
+    "imp_camera": "Оценка камер из каталога: основная, широкоугольная, телевик и фронтальная. Мегапиксели сами "
+                  "по себе почти ничего не значат. При сценарии «Фото и видео» вес камеры выше.",
     "imp_active": "Сколько часов телефон проработает с включённым экраном (оценка по батарее, экрану и чипу).",
     "imp_standby": "Сколько дней продержится в режиме ожидания — важно для «звонилки» и работы.",
     "imp_perf": "Мощность чипа (AnTuTu), объём ОЗУ и плавность экрана. Выше 120 Гц почти не учитывается.",
@@ -81,9 +82,11 @@ def phone_labels(df: pd.DataFrame) -> np.ndarray:
     # для частоты экрана не ранг, а шкала эффективной частоты: 144+ Гц почти не лучше 120 Гц
     hz = effective_refresh(df["refresh_hz"])
     hz_score = (hz - hz.min()) / (hz.max() - hz.min() + 1e-9)
-    score = (0.35 * rank("price_rub") + 0.25 * rank("antutu_k") + 0.10 * rank("camera_mp")
+    # камера — оценка камер, а не мегапиксели: «200 МП» в среднем бюджете не делают телефон флагманом
+    camera_rank = pd.Series(camera_quality(df)).rank(pct=True).to_numpy()
+    score = (0.35 * rank("price_rub") + 0.25 * rank("antutu_k") + 0.10 * camera_rank
              + 0.10 * rank("ram_gb") + 0.10 * hz_score + 0.05 * rank("charge_w")
-             + 0.05 * rank("year"))
+             + 0.05 * pd.Series(release_year(df)).rank(pct=True).to_numpy())
     lo, hi = np.quantile(score, [0.40, 0.72])
     return np.digitize(score, [lo, hi]).astype(int)
 
@@ -95,7 +98,7 @@ def preference_weights(a: dict) -> np.ndarray:
     chg, sto, new = a["imp_charge"] / 10, a["imp_storage"] / 10, a["imp_new"] / 10
     big = {0: 0.0, 1: -0.8, 2: 0.0, 3: 0.6, 4: 0.9}[a["screen_pref"]]
     w = np.zeros(len(PHONE_FEATURES))
-    w[_IDX["camera_mp"]] = cam + 0.5 * a["photo"]
+    w[_IDX["camera_score"]] = cam + 0.5 * a["photo"]
     w[_IDX["antutu_k"]] = perf + 0.8 * a["gaming"] + 0.2
     w[_IDX["refresh_hz"]] = 0.4 * perf + 0.4 * a["gaming"] + (0.4 if a["min_hz"] >= 120 else 0.0)
     w[_IDX["ram_gb"]] = 0.4 * perf + 0.3 * a["work"] + 0.3 * sto

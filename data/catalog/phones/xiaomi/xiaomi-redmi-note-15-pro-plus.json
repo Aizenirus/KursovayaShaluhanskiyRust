@@ -1,0 +1,160 @@
+{
+  "slug": "xiaomi-redmi-note-15-pro-plus",
+  "brand": "xiaomi",
+  "name": "Redmi Note 15 Pro+",
+  "full_name": "Xiaomi Redmi Note 15 Pro+",
+  "aliases": [],
+  "os": "Android",
+  "release_date": null,
+  "year": 2026,
+  "status": "on_sale",
+  "availability_ru": "official",
+  "form_factor": "bar",
+  "in_ml": true,
+  "chipset": "snapdragon-7s-gen-4",
+  "specs": {
+    "screen_in": 6.83,
+    "cover_screen_in": null,
+    "refresh_hz": 120,
+    "display_type": null,
+    "peak_nits": null,
+    "battery_mah": 6500,
+    "charge_w": 100,
+    "wireless_w": null,
+    "weight_g": 210,
+    "thickness_mm": null,
+    "ip_rating": null,
+    "has_5g": true,
+    "nfc": true,
+    "esim": false,
+    "ir_port": true,
+    "jack35": false,
+    "sd_card": false,
+    "update_years": null,
+    "_q": "estimated",
+    "_src": [
+      "project_seed",
+      "manufacturer:mi.com/global/product/redmi-note-15-pro-plus-5g/specs/"
+    ]
+  },
+  "variants": [
+    {
+      "ram_gb": 12,
+      "rom_gb": 256,
+      "price_rub": 22600,
+      "price_date": "2026-11-05",
+      "price_src": "project_seed",
+      "msrp_usd": null,
+      "is_base": true,
+      "_q": "estimated",
+      "_src": [
+        "project_seed"
+      ]
+    }
+  ],
+  "cameras": [
+    {
+      "role": "main",
+      "position": 0,
+      "sensor": null,
+      "mp": 200,
+      "aperture": 1.7,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": true,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:mi.com/global/product/redmi-note-15-pro-plus-5g/specs/"
+      ],
+      "sensor_size_inch": "1/1.4"
+    },
+    {
+      "role": "ultrawide",
+      "position": 0,
+      "sensor": null,
+      "mp": 8,
+      "aperture": 2.2,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:mi.com/global/product/redmi-note-15-pro-plus-5g/specs/"
+      ]
+    },
+    {
+      "role": "front",
+      "position": 0,
+      "sensor": null,
+      "mp": 32,
+      "aperture": 2.2,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "fixed",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:mi.com/global/product/redmi-note-15-pro-plus-5g/specs/"
+      ],
+      "sensor_size_inch": "1/3.6"
+    }
+  ],
+  "camera_features": {
+    "macro_mode": "none",
+    "macro_min_focus_cm": null,
+    "lossless_zoom_x": null,
+    "max_digital_zoom_x": null,
+    "dxomark": null,
+    "_q": "unknown",
+    "_src": []
+  },
+  "quirks": [],
+  "quirks_checked": false,
+  "special": [],
+  "photos": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Redmi_Note_15_Pro%2B_backside.jpg/960px-Redmi_Note_15_Pro%2B_backside.jpg",
+      "kind": "back",
+      "color_ru": null,
+      "author": "茅野ふたば",
+      "license": "CC BY-SA 4.0",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Redmi_Note_15_Pro%2B_backside.jpg",
+      "width": 960,
+      "height": null,
+      "origin": "wikimedia"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Redmi_Note_15_Pro%2B.jpg/960px-Redmi_Note_15_Pro%2B.jpg",
+      "kind": "lifestyle",
+      "color_ru": null,
+      "author": "茅野ふたば",
+      "license": "CC BY-SA 4.0",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Redmi_Note_15_Pro%2B.jpg",
+      "width": 960,
+      "height": null,
+      "origin": "wikimedia"
+    }
+  ],
+  "_meta": {
+    "created": "2026-11-21",
+    "updated": "2026-11-21",
+    "filled_by": "Claude Opus 5.5 (сведения до 2026-06) + tools/import_catalog_data.py"
+  }
+}

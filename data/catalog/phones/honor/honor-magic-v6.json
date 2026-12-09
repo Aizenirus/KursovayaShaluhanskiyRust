@@ -1,0 +1,218 @@
+{
+  "slug": "honor-magic-v6",
+  "brand": "honor",
+  "name": "Magic V6",
+  "full_name": "Honor Magic V6",
+  "aliases": [],
+  "os": "Android",
+  "release_date": "2026-03",
+  "year": 2026,
+  "status": "on_sale",
+  "availability_ru": "official",
+  "form_factor": "book_fold",
+  "in_ml": true,
+  "chipset": "snapdragon-8-elite-gen-5",
+  "specs": {
+    "screen_in": 7.95,
+    "cover_screen_in": 6.52,
+    "refresh_hz": 120,
+    "display_type": "LTPO OLED",
+    "peak_nits": null,
+    "battery_mah": 6660,
+    "charge_w": 80,
+    "wireless_w": 66,
+    "weight_g": 219,
+    "thickness_mm": null,
+    "ip_rating": "IP69",
+    "has_5g": true,
+    "nfc": true,
+    "esim": true,
+    "ir_port": true,
+    "jack35": false,
+    "sd_card": false,
+    "update_years": null,
+    "_q": "estimated",
+    "_src": [
+      "gsmarena:honor_magic_v6-review-2968",
+      "beebom:gadgets.beebom.com/news/honor-magic-v6-announced-with-snapdragon-8-elite-gen-5-and-6600mah-battery"
+    ]
+  },
+  "variants": [
+    {
+      "ram_gb": 16,
+      "rom_gb": 512,
+      "price_rub": 88111,
+      "price_date": "2026-11-21",
+      "price_src": "telegram_polzaskidki",
+      "msrp_usd": null,
+      "is_base": true,
+      "_q": "verified",
+      "_src": [
+        "telegram_polzaskidki:t.me/polzaSKIDKI/33076"
+      ]
+    }
+  ],
+  "cameras": [
+    {
+      "role": "ultrawide",
+      "position": 0,
+      "sensor": null,
+      "mp": 50,
+      "aperture": 2.2,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:honor.com/global/phones/honor-magic-v6/spec/"
+      ]
+    },
+    {
+      "role": "main",
+      "position": 0,
+      "sensor": null,
+      "mp": 50,
+      "aperture": 1.6,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": true,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:honor.com/global/phones/honor-magic-v6/spec/"
+      ]
+    },
+    {
+      "role": "tele",
+      "position": 0,
+      "sensor": null,
+      "mp": 64,
+      "aperture": 2.5,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": 3.0,
+      "ois": true,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:honor.com/global/phones/honor-magic-v6/spec/"
+      ]
+    },
+    {
+      "role": "front",
+      "position": 0,
+      "sensor": null,
+      "mp": 20,
+      "aperture": 2.2,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "fixed",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:honor.com/global/phones/honor-magic-v6/spec/"
+      ]
+    },
+    {
+      "role": "cover",
+      "position": 0,
+      "sensor": null,
+      "mp": 20,
+      "aperture": 2.2,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "fixed",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "manufacturer:honor.com/global/phones/honor-magic-v6/spec/"
+      ]
+    }
+  ],
+  "camera_features": {
+    "macro_mode": "ultrawide_af",
+    "macro_min_focus_cm": null,
+    "lossless_zoom_x": null,
+    "max_digital_zoom_x": null,
+    "dxomark": null,
+    "_q": "estimated",
+    "_src": [
+      "gsmarena:honor_magic_v6-review-2968",
+      "beebom:gadgets.beebom.com/news/honor-magic-v6-announced-with-snapdragon-8-elite-gen-5-and-6600mah-battery"
+    ]
+  },
+  "quirks": [],
+  "quirks_checked": false,
+  "special": [
+    {
+      "code": "book_fold",
+      "note_ru": "Складывается книжкой: большой внутренний экран и внешний.",
+      "_q": "estimated"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Honor_Magic_V6_rear.jpg/960px-Honor_Magic_V6_rear.jpg",
+      "kind": "back",
+      "color_ru": null,
+      "author": "茅野ふたば",
+      "license": "CC BY-SA 4.0",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Honor_Magic_V6_rear.jpg",
+      "width": 960,
+      "height": null,
+      "origin": "wikimedia"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Honor_Magic_V6.jpg/960px-Honor_Magic_V6.jpg",
+      "kind": "lifestyle",
+      "color_ru": null,
+      "author": "茅野ふたば",
+      "license": "CC BY-SA 4.0",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Honor_Magic_V6.jpg",
+      "width": 960,
+      "height": null,
+      "origin": "wikimedia"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Honor_Magic_V6_flipped.jpg/960px-Honor_Magic_V6_flipped.jpg",
+      "kind": "lifestyle",
+      "color_ru": null,
+      "author": "茅野ふたば",
+      "license": "CC BY-SA 4.0",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Honor_Magic_V6_flipped.jpg",
+      "width": 960,
+      "height": null,
+      "origin": "wikimedia"
+    }
+  ],
+  "_meta": {
+    "created": "2026-11-21",
+    "updated": "2026-11-21",
+    "filled_by": "Claude Opus 5.5 (сведения до 2026-06) + tools/import_catalog_data.py"
+  }
+}

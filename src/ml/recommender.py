@@ -16,12 +16,16 @@ CLUSTER_BONUS = 0.4       # максимум мягкого бонуса кла�
 CLASS_BONUS = 1.5         # вес вероятности класса от нейросети
 MAX_SAME_BRAND_TOP5 = 2
 MIN_GROUPS_TOP10 = 3
+# модель из другой группы ставится на 8–10 место, только если уступает лучшей из уже представленных групп
+# не больше чем на 1 балл (стандартное отклонение нормированной полезности). Обычно подстановка стоит ≈0,7 балла;
+# дороже — это уже провал: в выдаче «батарея на первом месте» оказывалась Motorola на 4300 мА·ч
+DIVERSITY_MAX_LOSS = 1.0
 DEAL_THRESHOLD, OVERPRICE_THRESHOLD = 0.15, 0.20
 
 # Группы признаков для «похожих по …»
 SIMILAR_BY = {
     "all": ("всем параметрам", None),
-    "camera": ("камере", ["camera_mp", "rom_gb"]),
+    "camera": ("камере", ["camera_score", "rom_gb"]),
     "battery": ("автономности", ["battery_mah", "active_h", "standby_d", "charge_w"]),
     "performance": ("производительности", ["antutu_k", "ram_gb", "refresh_hz"]),
     "screen": ("экрану и размеру", ["screen_in", "refresh_hz", "weight_g"]),
@@ -38,8 +42,8 @@ def full_name(brand: str, model: str) -> str:
 
 def plain_pros(p: pd.Series, top_features: list[str]) -> list[str]:
     """Плюсы телефона простым языком — для карточек в простом режиме."""
+    cam = pd.to_numeric(p.get("camera_score"), errors="coerce")
     phrases = {
-        "camera_mp": f"камера {p['camera_mp']:.0f} МП",
         "active_h": f"≈{p['active_h']:.0f} ч активной работы",
         "standby_d": f"≈{p['standby_d']:.0f} дней в ожидании",
         "battery_mah": f"батарея {p['battery_mah']:.0f} мА·ч",
@@ -53,6 +57,8 @@ def plain_pros(p: pd.Series, top_features: list[str]) -> list[str]:
         "year": f"модель {p['year']:.0f} года",
         "esim": "есть eSIM", "ir_port": "есть ИК-порт (пульт)", "nfc": "есть NFC", "has_5g": "есть 5G",
     }
+    if pd.notna(cam):  # без данных о камерах в плюсы её не пишем: в признаке у такой модели подставленное значение
+        phrases["camera_score"] = f"камера: оценка {cam:.0f}/100"
     return [phrases[f] for f in top_features if f in phrases][:3] or ["сбалансированный вариант"]
 
 
@@ -110,23 +116,29 @@ def score_phones(pipe: PhonePipeline, a: dict) -> dict:
 
 
 def diversify(order: np.ndarray, brands: np.ndarray, clusters: np.ndarray, n: int,
-              limit_brands: bool = True) -> list[int]:
-    """Разнообразие: не больше 2 моделей одного бренда в топ-5 и минимум 3 группы в топ-10.
+              limit_brands: bool = True, score: np.ndarray | None = None) -> list[int]:
+    """Разнообразие: не больше 2 моделей одного бренда в топ-5 и минимум 3 группы в топ-10
+    (если модель другой группы уступает не больше DIVERSITY_MAX_LOSS; score=None — правило жёсткое).
 
     limit_brands=False — когда бренд задан самим требованием (система iOS = только Apple)."""
     chosen, rest = [], list(order)
     while rest and len(chosen) < n:
-        pick = None
+        pick, first = None, None  # first — лучшая модель без учёта правила групп
+        groups = {clusters[j] for j in chosen}
+        need_group = 7 <= len(chosen) < 10 and len(groups) < MIN_GROUPS_TOP10
         for i in rest:
             if (limit_brands and len(chosen) < 5
                     and sum(brands[j] == brands[i] for j in chosen) >= MAX_SAME_BRAND_TOP5):
                 continue
-            groups = {clusters[j] for j in chosen}
-            if 7 <= len(chosen) < 10 and len(groups) < MIN_GROUPS_TOP10 and clusters[i] in groups:
+            first = i if first is None else first
+            if need_group and clusters[i] in groups:
                 continue
             pick = i
             break
-        pick = rest[0] if pick is None else pick
+        if (pick is not None and first is not None and pick != first and score is not None
+                and score[pick] < score[first] - DIVERSITY_MAX_LOSS):
+            pick = first
+        pick = (rest[0] if first is None else first) if pick is None else pick
         chosen.append(pick)
         rest.remove(pick)
     return chosen
@@ -205,7 +217,8 @@ def recommend(pipe: PhonePipeline, a: dict, top_n: int = 10, fair: dict | None =
     ok = [i for i in order if feas[i]]
     bad = [i for i in order if not feas[i]]
     limit_brands = a.get("os_pref", 0) != 2  # iOS — это только Apple, ограничение бренда бессмысленно
-    picked = diversify(np.array(ok, dtype=int), brands, clusters, top_n, limit_brands) if diverse else ok[:top_n]
+    picked = (diversify(np.array(ok, dtype=int), brands, clusters, top_n, limit_brands, score) if diverse
+              else ok[:top_n])
     if pad or not picked:
         picked += bad[:max(0, top_n - len(picked))]
     unmet = unmet_requirements(a, phones)

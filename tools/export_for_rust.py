@@ -14,6 +14,7 @@ import time
 from pathlib import Path
 
 import numpy as np
+import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
@@ -70,6 +71,9 @@ def export(pipe: PhonePipeline, fair: dict | None) -> dict:
         row = {c: (p[c].item() if hasattr(p[c], "item") else p[c]) for c in PHONE_COLS}
         row["price_source"] = str(row.get("price_source") or "")
         row["full_name"] = full_name(p["brand"], p["model"])
+        # оценка камер из каталога; null — данных нет (в признаке модели у такой модели подставленное значение)
+        cam = p.get("camera_score")
+        row["camera_score"] = None if cam is None or pd.isna(cam) else float(cam)
         plist.append(row)
     sc, mlp = pipe.model_.named_steps["sc"], pipe.model_.named_steps["clf"]
     t = pipe.metrics_["test"]
@@ -141,7 +145,13 @@ def main():
     db.init_db()
     phones = db.get_phones()
     pipe = PhonePipeline.load()
-    if pipe is None or len(pipe.phones_) != len(phones):
+    # переобучать при любой правке данных, а не только при смене числа моделей: иначе новые оценки камер,
+    # цены или характеристики молча не попадали в model.json
+    cols = ["id", "model", *db.NUMERIC_COLS, db.CAMERA_SCORE, db.RELEASE]
+    same = (pipe is not None and len(pipe.phones_) == len(phones)
+            and pipe.phones_.reindex(columns=cols).reset_index(drop=True)
+            .equals(phones.reindex(columns=cols).reset_index(drop=True)))
+    if not same:
         print("обучаю конвейер…")
         pipe = PhonePipeline().fit(phones, db.get_liked_feedback(), db.get_liked_feedback(False))
         pipe.save()

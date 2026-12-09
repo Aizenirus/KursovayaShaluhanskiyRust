@@ -1,0 +1,285 @@
+{
+  "slug": "samsung-galaxy-z-trifold",
+  "brand": "samsung",
+  "name": "Galaxy Z TriFold",
+  "full_name": "Samsung Galaxy Z TriFold",
+  "aliases": [],
+  "os": "Android",
+  "release_date": "2025-12-01",
+  "year": 2025,
+  "status": "on_sale",
+  "availability_ru": "not_sold",
+  "form_factor": "trifold",
+  "in_ml": false,
+  "chipset": "snapdragon-8-elite-for-galaxy",
+  "specs": {
+    "screen_in": 10.0,
+    "cover_screen_in": 6.5,
+    "refresh_hz": 120,
+    "display_type": "Dynamic AMOLED 2X",
+    "peak_nits": 1600,
+    "battery_mah": 5600,
+    "charge_w": 45,
+    "wireless_w": 15,
+    "weight_g": 309,
+    "thickness_mm": 3.9,
+    "ip_rating": "IP48",
+    "has_5g": true,
+    "nfc": true,
+    "esim": true,
+    "ir_port": false,
+    "jack35": false,
+    "sd_card": false,
+    "update_years": 7,
+    "_q": "verified",
+    "_src": [
+      "wikipedia:Samsung_Galaxy_Z_TriFold",
+      "ai_knowledge"
+    ]
+  },
+  "variants": [
+    {
+      "ram_gb": 16,
+      "rom_gb": 512,
+      "price_rub": null,
+      "price_date": null,
+      "price_src": null,
+      "msrp_usd": null,
+      "is_base": true,
+      "_q": "unknown",
+      "_src": []
+    },
+    {
+      "ram_gb": 16,
+      "rom_gb": 1024,
+      "price_rub": null,
+      "price_date": null,
+      "price_src": null,
+      "msrp_usd": null,
+      "is_base": false,
+      "_q": "unknown",
+      "_src": []
+    }
+  ],
+  "cameras": [
+    {
+      "role": "main",
+      "position": 0,
+      "sensor": "samsung-isocell-hp2",
+      "mp": 200,
+      "aperture": 1.7,
+      "focal_mm": 24,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": true,
+      "af": "dual_pixel",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": 84,
+      "processing_basis": "reviews_rubric",
+      "_q": "verified",
+      "_src": [
+        "wikipedia:Samsung_Galaxy_Z_TriFold",
+        "ai_knowledge"
+      ]
+    },
+    {
+      "role": "ultrawide",
+      "position": 0,
+      "sensor": null,
+      "mp": 12,
+      "aperture": 2.2,
+      "focal_mm": 13,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "dual_pixel",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": 64,
+      "processing_basis": "reviews_rubric",
+      "_q": "verified",
+      "_src": [
+        "wikipedia:Samsung_Galaxy_Z_TriFold",
+        "ai_knowledge"
+      ]
+    },
+    {
+      "role": "tele",
+      "position": 0,
+      "sensor": null,
+      "mp": 10,
+      "aperture": 2.4,
+      "focal_mm": 67,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": true,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": 68,
+      "processing_basis": "reviews_rubric",
+      "_q": "verified",
+      "_src": [
+        "wikipedia:Samsung_Galaxy_Z_TriFold",
+        "ai_knowledge"
+      ]
+    },
+    {
+      "role": "cover",
+      "position": 0,
+      "sensor": null,
+      "mp": 10,
+      "aperture": 2.2,
+      "focal_mm": 24,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "fixed",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": 68,
+      "processing_basis": "reviews_rubric",
+      "_q": "estimated",
+      "_src": [
+        "ai_knowledge"
+      ]
+    },
+    {
+      "role": "front",
+      "position": 0,
+      "sensor": null,
+      "mp": 10,
+      "aperture": 2.2,
+      "focal_mm": 18.0,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "fixed",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": 68,
+      "processing_basis": "reviews_rubric",
+      "_q": "verified",
+      "_src": [
+        "wikipedia:Samsung_Galaxy_Z_TriFold",
+        "ai_knowledge"
+      ]
+    }
+  ],
+  "camera_features": {
+    "macro_mode": "ultrawide_af",
+    "macro_min_focus_cm": null,
+    "lossless_zoom_x": 2,
+    "max_digital_zoom_x": 30,
+    "dxomark": null,
+    "_q": "estimated",
+    "_src": [
+      "ai_knowledge"
+    ]
+  },
+  "quirks": [
+    {
+      "code": "long_updates",
+      "severity": 3,
+      "note_ru": "7 лет обновлений по официальной политике Samsung.",
+      "evidence": [],
+      "_q": "estimated"
+    },
+    {
+      "code": "good_ai_assistant",
+      "severity": 3,
+      "note_ru": "Набор ИИ-функций производителя: перевод звонков, правка фото, сводки; часть зависит от региона.",
+      "evidence": [],
+      "_q": "estimated"
+    },
+    {
+      "code": "desktop_mode",
+      "severity": 3,
+      "note_ru": "DeX прямо на 10-дюймовом внутреннем экране, без монитора.",
+      "evidence": [],
+      "_q": "estimated"
+    }
+  ],
+  "quirks_checked": false,
+  "special": [
+    {
+      "code": "trifold",
+      "note_ru": "Два шарнира и три секции экрана.",
+      "_q": "estimated"
+    }
+  ],
+  "photos": [
+    {
+      "author": "Striker9498",
+      "color_ru": null,
+      "height": 720,
+      "kind": "lifestyle",
+      "license": "CC0",
+      "origin": "wikimedia",
+      "source_page": "https://commons.wikimedia.org/wiki/File:20251209_%EC%82%BC%EC%84%B1_%EA%B0%A4%EB%9F%AD%EC%8B%9C_Z_%ED%8A%B8%EB%9D%BC%EC%9D%B4%ED%8F%B4%EB%93%9C.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/20251209_%EC%82%BC%EC%84%B1_%EA%B0%A4%EB%9F%AD%EC%8B%9C_Z_%ED%8A%B8%EB%9D%BC%EC%9D%B4%ED%8F%B4%EB%93%9C.jpg/960px-20251209_%EC%82%BC%EC%84%B1_%EA%B0%A4%EB%9F%AD%EC%8B%9C_Z_%ED%8A%B8%EB%9D%BC%EC%9D%B4%ED%8F%B4%EB%93%9C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960
+    },
+    {
+      "author": "ΚΑ ΚΙΤ",
+      "color_ru": null,
+      "height": 720,
+      "kind": "lifestyle",
+      "license": "CC BY-SA 4.0",
+      "origin": "wikimedia",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Galaxy_TriFold.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Galaxy_TriFold.jpg/960px-Galaxy_TriFold.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960
+    },
+    {
+      "author": "ΚΑ ΚΙΤ",
+      "color_ru": null,
+      "height": 720,
+      "kind": "lifestyle",
+      "license": "CC BY-SA 4.0",
+      "origin": "wikimedia",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Samsung_TriFold.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Samsung_TriFold.jpg/960px-Samsung_TriFold.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960
+    },
+    {
+      "author": "ΚΑ ΚΙΤ",
+      "color_ru": null,
+      "height": 720,
+      "kind": "lifestyle",
+      "license": "CC BY-SA 4.0",
+      "origin": "wikimedia",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_TriFold.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Samsung_Galaxy_TriFold.jpg/960px-Samsung_Galaxy_TriFold.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960
+    },
+    {
+      "author": "ΚΑ ΚΙΤ",
+      "color_ru": null,
+      "height": 720,
+      "kind": "lifestyle",
+      "license": "CC BY-SA 4.0",
+      "origin": "wikimedia",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Galaxy_Z_TriFold.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Galaxy_Z_TriFold.jpg/960px-Galaxy_Z_TriFold.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960
+    },
+    {
+      "author": "ΚΑ ΚΙΤ",
+      "color_ru": null,
+      "height": 720,
+      "kind": "lifestyle",
+      "license": "CC BY-SA 4.0",
+      "origin": "wikimedia",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Z_TriFold.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Samsung_Galaxy_Z_TriFold.jpg/960px-Samsung_Galaxy_Z_TriFold.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960
+    }
+  ],
+  "_meta": {
+    "created": "2026-11-21",
+    "updated": "2026-11-21",
+    "filled_by": "Claude Opus 5.5 (сведения до 2026-06) + tools/import_catalog_data.py"
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "slug": "samsung-galaxy-z-flip8",
+  "brand": "samsung",
+  "name": "Galaxy Z Flip8",
+  "full_name": "Samsung Galaxy Z Flip8",
+  "aliases": [],
+  "os": "Android",
+  "release_date": "2026-08-07",
+  "year": 2026,
+  "status": "on_sale",
+  "availability_ru": "parallel_import",
+  "form_factor": "flip",
+  "in_ml": true,
+  "chipset": "exynos-2600",
+  "specs": {
+    "screen_in": 6.9,
+    "cover_screen_in": 4.1,
+    "refresh_hz": 120,
+    "display_type": null,
+    "peak_nits": null,
+    "battery_mah": 4300,
+    "charge_w": 25,
+    "wireless_w": null,
+    "weight_g": 180,
+    "thickness_mm": null,
+    "ip_rating": null,
+    "has_5g": true,
+    "nfc": true,
+    "esim": true,
+    "ir_port": false,
+    "jack35": false,
+    "sd_card": false,
+    "update_years": null,
+    "_q": "verified",
+    "_src": [
+      "wikipedia:Samsung_Galaxy_Z_Flip_8",
+      "project_seed",
+      "notebookcheck:notebookcheck.net/Samsung-Galaxy-Z-Flip8-Reviews-and-Specs.1352353.0.html",
+      "manufacturer:samsung.com/ph/mobile/mobile-phone-buying-guide/galaxy-z-flip8-features-specs/"
+    ]
+  },
+  "variants": [
+    {
+      "ram_gb": 12,
+      "rom_gb": 256,
+      "price_rub": 89575,
+      "price_date": "2026-11-19",
+      "price_src": "telegram_polzaskidki",
+      "msrp_usd": null,
+      "is_base": true,
+      "_q": "verified",
+      "_src": [
+        "telegram_polzaskidki:t.me/polzaSKIDKI/32963"
+      ]
+    }
+  ],
+  "cameras": [
+    {
+      "role": "main",
+      "position": 0,
+      "sensor": null,
+      "mp": 50.0,
+      "aperture": 1.8,
+      "focal_mm": 23.0,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": true,
+      "af": "dual_pixel",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "wikipedia:Samsung_Galaxy_Z_Flip_8"
+      ]
+    },
+    {
+      "role": "ultrawide",
+      "position": 0,
+      "sensor": null,
+      "mp": 12.0,
+      "aperture": 2.2,
+      "focal_mm": 13.0,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "wikipedia:Samsung_Galaxy_Z_Flip_8"
+      ]
+    },
+    {
+      "role": "front",
+      "position": 0,
+      "sensor": null,
+      "mp": 10.0,
+      "aperture": 2.2,
+      "focal_mm": 23.0,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "fixed",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "verified",
+      "_src": [
+        "wikipedia:Samsung_Galaxy_Z_Flip_8"
+      ]
+    }
+  ],
+  "camera_features": {
+    "macro_mode": "none",
+    "macro_min_focus_cm": null,
+    "lossless_zoom_x": null,
+    "max_digital_zoom_x": null,
+    "dxomark": null,
+    "_q": "unknown",
+    "_src": []
+  },
+  "quirks": [],
+  "quirks_checked": false,
+  "special": [
+    {
+      "code": "flip",
+      "note_ru": "Раскладушка с внешним экраном.",
+      "_q": "estimated"
+    }
+  ],
+  "photos": [],
+  "_meta": {
+    "created": "2026-11-21",
+    "updated": "2026-11-21",
+    "filled_by": "Claude Opus 5.5 (сведения до 2026-06) + tools/import_catalog_data.py"
+  }
+}

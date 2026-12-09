@@ -1,0 +1,162 @@
+{
+  "slug": "honor-600-pro",
+  "brand": "honor",
+  "name": "600 Pro",
+  "full_name": "Honor 600 Pro",
+  "aliases": [],
+  "os": "Android",
+  "release_date": null,
+  "year": 2026,
+  "status": "on_sale",
+  "availability_ru": "official",
+  "form_factor": "bar",
+  "in_ml": true,
+  "chipset": "snapdragon-8-elite",
+  "specs": {
+    "screen_in": 6.57,
+    "cover_screen_in": null,
+    "refresh_hz": 120,
+    "display_type": "OLED",
+    "peak_nits": null,
+    "battery_mah": 7000,
+    "charge_w": 80,
+    "wireless_w": 50,
+    "weight_g": 200,
+    "thickness_mm": 7.8,
+    "ip_rating": "IP69",
+    "has_5g": true,
+    "nfc": true,
+    "esim": true,
+    "ir_port": true,
+    "jack35": false,
+    "sd_card": false,
+    "update_years": null,
+    "_q": "estimated",
+    "_src": [
+      "manufacturer:honor.com/kw-en/phones/honor-600-pro/",
+      "digitalcameraworld:digitalcameraworld.com/tech/android-phones/honor-600-pro-review"
+    ]
+  },
+  "variants": [
+    {
+      "ram_gb": 12,
+      "rom_gb": 512,
+      "price_rub": 46769,
+      "price_date": "2026-11-08",
+      "price_src": "telegram_ishopper",
+      "msrp_usd": null,
+      "is_base": true,
+      "_q": "verified",
+      "_src": [
+        "telegram_polzaskidki:t.me/polzaSKIDKI/31906"
+      ]
+    }
+  ],
+  "cameras": [
+    {
+      "role": "main",
+      "position": 0,
+      "sensor": null,
+      "mp": 200,
+      "aperture": 1.9,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": true,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": 80,
+      "processing_basis": "reviews_rubric",
+      "_q": "estimated",
+      "_src": [
+        "manufacturer:honor.com/kw-en/phones/honor-600-pro/",
+        "digitalcameraworld:digitalcameraworld.com/tech/android-phones/honor-600-pro-review"
+      ]
+    },
+    {
+      "role": "ultrawide",
+      "position": 0,
+      "sensor": null,
+      "mp": 12,
+      "aperture": null,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": 55,
+      "processing_basis": "reviews_rubric",
+      "_q": "estimated",
+      "_src": [
+        "manufacturer:honor.com/kw-en/phones/honor-600-pro/",
+        "digitalcameraworld:digitalcameraworld.com/tech/android-phones/honor-600-pro-review"
+      ]
+    },
+    {
+      "role": "periscope",
+      "position": 0,
+      "sensor": null,
+      "mp": 50,
+      "aperture": 2.8,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": 3.5,
+      "ois": true,
+      "af": "pdaf",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "estimated",
+      "_src": [
+        "manufacturer:honor.com/kw-en/phones/honor-600-pro/",
+        "digitalcameraworld:digitalcameraworld.com/tech/android-phones/honor-600-pro-review"
+      ]
+    },
+    {
+      "role": "front",
+      "position": 0,
+      "sensor": null,
+      "mp": 50,
+      "aperture": 2,
+      "focal_mm": null,
+      "fov_deg": null,
+      "optical_zoom_x": null,
+      "ois": false,
+      "af": "fixed",
+      "min_focus_cm": null,
+      "video_max": null,
+      "processing_score": null,
+      "processing_basis": null,
+      "_q": "estimated",
+      "_src": [
+        "manufacturer:honor.com/kw-en/phones/honor-600-pro/",
+        "digitalcameraworld:digitalcameraworld.com/tech/android-phones/honor-600-pro-review"
+      ]
+    }
+  ],
+  "camera_features": {
+    "macro_mode": "ultrawide_af",
+    "macro_min_focus_cm": null,
+    "lossless_zoom_x": null,
+    "max_digital_zoom_x": null,
+    "dxomark": null,
+    "_q": "estimated",
+    "_src": [
+      "manufacturer:honor.com/kw-en/phones/honor-600-pro/",
+      "digitalcameraworld:digitalcameraworld.com/tech/android-phones/honor-600-pro-review"
+    ]
+  },
+  "quirks": [],
+  "quirks_checked": false,
+  "special": [],
+  "photos": [],
+  "_meta": {
+    "created": "2026-11-21",
+    "updated": "2026-11-21",
+    "filled_by": "Claude Opus 5.5 (сведения до 2026-06) + tools/import_catalog_data.py"
+  }
+}

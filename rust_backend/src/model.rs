@@ -37,6 +37,10 @@ pub struct Phone {
     pub standby_d: f64,
     #[serde(default)]
     pub price_source: String,
+    /// Итоговая оценка камер из каталога (0–100); None — данных о камерах нет.
+    /// В признаке модели «камера» у такой модели подставленное значение (типичное для цены и года).
+    #[serde(default)]
+    pub camera_score: Option<f64>,
 }
 
 #[derive(Deserialize)]
@@ -217,7 +221,7 @@ impl Model {
         let fi = FeatureIdx {
             price: pos("price_rub")?, ram: pos("ram_gb")?, rom: pos("rom_gb")?, battery: pos("battery_mah")?,
             screen: pos("screen_in")?, refresh: pos("refresh_hz")?, weight: pos("weight_g")?,
-            camera: pos("camera_mp")?, antutu: pos("antutu_k")?, charge: pos("charge_w")?, g5: pos("has_5g")?,
+            camera: pos("camera_score")?, antutu: pos("antutu_k")?, charge: pos("charge_w")?, g5: pos("has_5g")?,
             nfc: pos("nfc")?, esim: pos("esim")?, year: pos("year")?, ir: pos("ir_port")?,
             active: pos("active_h")?, standby: pos("standby_d")?,
         };

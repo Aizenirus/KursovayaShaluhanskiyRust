@@ -1,0 +1,7 @@
+# Ручные соответствия «модель каталога → страница GSMArena» для tools/fetch_gsmarena.py.
+# Нужны только там, где поиск по названию нашёл не тот телефон (список — data/sources/gsmarena_review.csv).
+# Формат: slug<TAB или пробел>id   или   slug<TAB или пробел>ссылка на страницу gsmarena.com
+# id — число в конце ссылки: https://www.gsmarena.com/apple_iphone_16_pro_max-13123.php → 13123
+#
+# Пример:
+# apple-iphone-16-pro-max	13123

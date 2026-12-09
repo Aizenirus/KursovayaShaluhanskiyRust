@@ -24,7 +24,7 @@ from src.preprocess import split_train_val_test
 MODEL_PATH = MODELS_DIR / "pipeline.joblib"
 REGISTRY_PATH = MODELS_DIR / "registry.json"
 # меняется при изменении признаков/анкеты: старые сохранённые модели не загружаются
-MODEL_VERSION = 5
+MODEL_VERSION = 7  # 6: камера — оценка из каталога; 7: новизна по месяцу выхода
 RUGGED_NAME = "Защищённые «броневики»"
 
 

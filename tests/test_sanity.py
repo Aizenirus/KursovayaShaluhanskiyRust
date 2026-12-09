@@ -9,9 +9,9 @@ from src import db
 from src.ml.ahp import ahp_weights
 from src.ml.classifier import RUGGED_NAME, PhonePipeline
 from src.ml.evaluation import ndcg_at_k
-from src.ml.features import effective_refresh, is_rugged
+from src.ml.features import camera_quality, effective_refresh, is_rugged
 from src.ml.labeling import IMPORTANCE_DEFAULTS, PRESETS
-from src.ml.recommender import MAX_SAME_BRAND_TOP5, recommend, score_phones
+from src.ml.recommender import DIVERSITY_MAX_LOSS, MAX_SAME_BRAND_TOP5, recommend, score_phones
 from src.preprocess import MinMaxScalerCustom
 
 
@@ -85,6 +85,24 @@ def test_photo_top5_good_camera(pipe):
     assert (t["Камера, МП"] >= 50).all()
 
 
+def test_camera_feature_is_score_not_megapixels(pipe):
+    """«Камера» — оценка камер из каталога: дописанные «200 МП» не меняют признак ни одной модели
+    (раньше 200-мегапиксельные модели без данных о камерах занимали верх выдачи в 30–50 тыс.)."""
+    ref = pipe.space_.camera_ref_
+    assert ref is not None, "в базе нет оценок камер — признак откатился на мегапиксели"
+    df = pipe.phones_.copy()
+    before = camera_quality(df, ref)
+    df["camera_mp"] = 200
+    assert np.allclose(camera_quality(df, ref), before)
+    # у модели без данных — типичная оценка для её цены и года: в пределах шкалы и не ниже у более дорогой
+    unknown = df["camera_score"].isna().to_numpy()
+    assert ((before[unknown] >= 0) & (before[unknown] <= 100)).all()
+    for year in np.unique(df.loc[unknown, "year"]):
+        same = unknown & (df["year"] == year).to_numpy()
+        by_price = before[same][np.argsort(df.loc[same, "price_rub"].to_numpy(), kind="stable")]
+        assert (np.diff(by_price) >= -1e-9).all()
+
+
 @pytest.mark.parametrize("preset", list(PRESETS))
 def test_top10_within_budget(pipe, preset):
     t = recommend(pipe, answers(preset, budget_rub=40000))["table"]
@@ -93,10 +111,17 @@ def test_top10_within_budget(pipe, preset):
 
 @pytest.mark.parametrize("preset", list(PRESETS))
 def test_diversity(pipe, preset):
-    t = recommend(pipe, answers(preset, budget_rub=40000))["table"]
+    a = answers(preset, budget_rub=40000)
+    t = recommend(pipe, a)["table"]
     brands = t["Телефон"].head(5).str.split().str[0]
     assert brands.value_counts().max() <= MAX_SAME_BRAND_TOP5
-    assert t["Кластер"].nunique() >= 3
+    if t["Кластер"].nunique() < 3:
+        # меньше трёх групп — только если лучшая модель новой группы уступала 8-му месту больше DIVERSITY_MAX_LOSS
+        s = score_phones(pipe, a)
+        groups = set(t["Кластер"])
+        other = [i for i in np.argsort(-s["score"], kind="stable")
+                 if s["feasible"][i] and pipe.cluster_names_[int(pipe.clusters_[i])] not in groups]
+        assert not other or s["score"][other[0]] < t["Оценка"].iloc[7] - DIVERSITY_MAX_LOSS + 0.01
 
 
 def test_hint_when_requirements_too_strict(pipe):

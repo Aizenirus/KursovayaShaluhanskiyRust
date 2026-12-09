@@ -10,7 +10,7 @@ from src.ml.features import PHONE_FEATURES
 # (признак, знак отклонения центроида) -> как назвать кластер
 CLUSTER_WORDS = {
     ("price_rub", -1): "бюджетные", ("price_rub", 1): "премиум",
-    ("battery_mah", 1): "автономные", ("camera_mp", 1): "камерофоны",
+    ("battery_mah", 1): "автономные", ("camera_score", 1): "камерофоны",
     ("antutu_k", 1): "мощные", ("refresh_hz", 1): "игровые",
     ("weight_g", -1): "компактные", ("weight_g", 1): "тяжёлые/защищённые",
     ("screen_in", 1): "большой экран", ("screen_in", -1): "небольшой экран",
